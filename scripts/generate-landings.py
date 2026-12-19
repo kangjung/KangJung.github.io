@@ -95,8 +95,9 @@ def render(item: dict, lang: str) -> str:
     slug, kind = item["slug"], item["type"]
     group = "games" if kind == "game" else "apps"
     c = COPY[lang]
-    variant, accent, paper, ink, headline_ko, headline_en, highlights = PROFILES[slug]
-    headline = headline_ko if lang == "ko" else headline_en
+    _, accent, paper, _, _, _, highlights = PROFILES[slug]
+    home = "/" if lang == "ko" else "/en/"
+    listing = c[group] + " 목록" if lang == "ko" else "All " + group
     highlight_html = "".join(
         f'<div><span class="highlight-number">0{i}</span><p>{esc(pair[0 if lang == "ko" else 1])}</p></div>'
         for i, pair in enumerate(highlights, 1)
@@ -188,7 +189,7 @@ def render(item: dict, lang: str) -> str:
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="{paper}">
+  <meta name="theme-color" content="#ffffff">
   <title>{esc(page_title)}</title>
   <meta name="description" content="{esc(lead)}">
   <link rel="canonical" href="{esc(url)}">
@@ -201,23 +202,31 @@ def render(item: dict, lang: str) -> str:
   <meta property="og:url" content="{esc(url)}">
   <meta property="og:image" content="{esc(BASE + cover if cover.startswith('/') else cover)}">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="/assets/landing.css">
+  <link rel="preload" href="/assets/home/font.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/home/detail-shell.css">
+  <link rel="stylesheet" href="/assets/home/product.css">
+  <script>
+    try {{
+      const theme = localStorage.getItem('color-scheme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light')
+      document.documentElement.dataset.theme = theme
+    }} catch {{}}
+  </script>
   <script type="application/ld+json">{schema_json}</script>
 </head>
-<body class="product-{kind} design-{variant}" style="--accent:{accent};--paper:{paper};--ink:{ink}">
+<body class="product-{kind}" style="--accent:{accent};--tint:{paper}">
   <a class="skip" href="#main">{"본문으로" if lang == "ko" else "Skip to content"}</a>
-  <header class="site-header"><div class="wrap header-inner">
-    <a class="brand product-brand" href="./">{icon_html}<span>{esc(title)}</span></a>
+  <header class="kj-head"><div class="kj-wrap">
+    <a class="kj-brand" href="{home}">KangJung</a>
     <nav aria-label="{"페이지 이동" if lang == "ko" else "Page navigation"}">
-      <a href="/{'' if lang == 'ko' else 'en/'}#{group}">{c["games"] if kind == "game" else c["apps"]}</a>
-      <a href="{other}" lang="{"ko" if lang == "en" else "en"}" hreflang="{"ko" if lang == "en" else "en"}">{other_lang}</a>
+      <a class="kj-back" href="{home}#{group}">{listing}</a>
+      <a class="kj-lang" href="{other}" lang="{"ko" if lang == "en" else "en"}" hreflang="{"ko" if lang == "en" else "en"}" aria-label="{other_lang}">{"KO" if lang == "en" else "EN"}</a>
     </nav>
   </div></header>
   <main id="main">
     <section class="hero wrap">
       <div class="hero-copy">
-        <p class="eyebrow">{esc(title)} <span>·</span> {"ANDROID" if kind == "app" else "PLAY BY KANGJUNG"}</p>
-        <h1>{'<br>'.join(esc(line) for line in headline.splitlines())}</h1>
+        <div class="identity">{icon_html}<span>{c[group]}</span></div>
+        <h1>{esc(title)}</h1>
         <p class="lead">{esc(lead)}</p>
         <div class="actions">{store_links}</div>
       </div>
@@ -229,10 +238,10 @@ def render(item: dict, lang: str) -> str:
       {feature_html}
       {gallery_html}
       {video_html}
-      <section class="closing"><p class="eyebrow">{esc(title)}</p><h2>{"지금 시작해 보세요." if lang == "ko" else "Make it yours."}</h2>
+      <div class="closing">
+        <a class="back-link" href="{home}#{group}"><span aria-hidden="true">←</span> {listing}</a>
         <div class="actions">{store_links}</div>
-        <a class="back-link" href="/{'' if lang == 'ko' else 'en/'}#{group}">{c["home"]} <span aria-hidden="true">↗</span></a>
-      </section>
+      </div>
     </div>
   </main>
   <footer class="site-footer"><div class="wrap footer-inner"><span>© KangJung</span><nav>{privacy}<a href="mailto:aaggf1112@gmail.com">{c["contact"]}</a></nav></div></footer>

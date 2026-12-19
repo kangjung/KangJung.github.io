@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#14162e">
+  <meta name="theme-color" content="#ffffff">
   <title>행성 수박 게임 | KangJung</title>
   <meta name="description" content="수박 게임의 행성 버전. 행성을 충돌시켜 더 큰 행성을 만드는 게임">
   <link rel="canonical" href="https://kangjung.github.io/games/planet-game/">
@@ -16,23 +16,31 @@
   <meta property="og:url" content="https://kangjung.github.io/games/planet-game/">
   <meta property="og:image" content="https://kangjung.github.io/game/img/planet.png">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="/assets/landing.css">
+  <link rel="preload" href="/assets/home/font.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/home/detail-shell.css">
+  <link rel="stylesheet" href="/assets/home/product.css">
+  <script>
+    try {
+      const theme = localStorage.getItem('color-scheme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light')
+      document.documentElement.dataset.theme = theme
+    } catch {}
+  </script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoGame", "name": "행성 수박 게임", "description": "수박 게임의 행성 버전. 행성을 충돌시켜 더 큰 행성을 만드는 게임", "url": "https://kangjung.github.io/games/planet-game/", "image": "https://kangjung.github.io/game/img/planet.png", "inLanguage": "ko", "author": {"@type": "Person", "name": "KangJung", "url": "https://kangjung.github.io/"}, "sameAs": ["https://play.google.com/store/apps/details?id=com.Kangjung.PlanetGame", "https://m.onestore.co.kr/mobilepoc/apps/appsDetail.omp?prodId=0000773862", "https://store.Whale.naver.com/detail/ndojlolokbmkbadhmmjdndmlaegjhlni", "https://kangjung.itch.io/planet-game"]}</script>
 </head>
-<body class="product-game design-cosmos" style="--accent:#c4b0ff;--paper:#14162e;--ink:#f2edff">
+<body class="product-game" style="--accent:#c4b0ff;--tint:#14162e">
   <a class="skip" href="#main">본문으로</a>
-  <header class="site-header"><div class="wrap header-inner">
-    <a class="brand product-brand" href="./"><img class="app-icon" src="/game/img/icon2.png" alt="" width="84" height="84"><span>행성 수박 게임</span></a>
+  <header class="kj-head"><div class="kj-wrap">
+    <a class="kj-brand" href="/">KangJung</a>
     <nav aria-label="페이지 이동">
-      <a href="/#games">게임</a>
-      <a href="en/" lang="en" hreflang="en">English</a>
+      <a class="kj-back" href="/#games">게임 목록</a>
+      <a class="kj-lang" href="en/" lang="en" hreflang="en" aria-label="English">EN</a>
     </nav>
   </div></header>
   <main id="main">
     <section class="hero wrap">
       <div class="hero-copy">
-        <p class="eyebrow">행성 수박 게임 <span>·</span> PLAY BY KANGJUNG</p>
-        <h1>작은 행성 둘,<br>더 큰 우주 하나.</h1>
+        <div class="identity"><img class="app-icon" src="/game/img/icon2.png" alt="" width="84" height="84"><span>게임</span></div>
+        <h1>행성 수박 게임</h1>
         <p class="lead">수박 게임의 행성 버전. 행성을 충돌시켜 더 큰 행성을 만드는 게임</p>
         <div class="actions"><a class="store-button" href="https://play.google.com/store/apps/details?id=com.Kangjung.PlanetGame" target="_blank" rel="noopener noreferrer">Google Play <span aria-hidden="true">↗</span></a><a class="store-button" href="https://m.onestore.co.kr/mobilepoc/apps/appsDetail.omp?prodId=0000773862" target="_blank" rel="noopener noreferrer">원스토어 <span aria-hidden="true">↗</span></a><a class="store-button" href="https://store.Whale.naver.com/detail/ndojlolokbmkbadhmmjdndmlaegjhlni" target="_blank" rel="noopener noreferrer">Whale Store <span aria-hidden="true">↗</span></a><a class="store-button" href="https://kangjung.itch.io/planet-game" target="_blank" rel="noopener noreferrer">itch.io <span aria-hidden="true">↗</span></a></div>
       </div>
@@ -44,10 +52,10 @@
       
       
       <section class="section"><h2>플레이 영상</h2><div class="video"><iframe src="https://www.youtube-nocookie.com/embed/xMWiHdya8hE" title="행성 수박 게임" loading="lazy" allowfullscreen></iframe></div></section>
-      <section class="closing"><p class="eyebrow">행성 수박 게임</p><h2>지금 시작해 보세요.</h2>
+      <div class="closing">
+        <a class="back-link" href="/#games"><span aria-hidden="true">←</span> 게임 목록</a>
         <div class="actions"><a class="store-button" href="https://play.google.com/store/apps/details?id=com.Kangjung.PlanetGame" target="_blank" rel="noopener noreferrer">Google Play <span aria-hidden="true">↗</span></a><a class="store-button" href="https://m.onestore.co.kr/mobilepoc/apps/appsDetail.omp?prodId=0000773862" target="_blank" rel="noopener noreferrer">원스토어 <span aria-hidden="true">↗</span></a><a class="store-button" href="https://store.Whale.naver.com/detail/ndojlolokbmkbadhmmjdndmlaegjhlni" target="_blank" rel="noopener noreferrer">Whale Store <span aria-hidden="true">↗</span></a><a class="store-button" href="https://kangjung.itch.io/planet-game" target="_blank" rel="noopener noreferrer">itch.io <span aria-hidden="true">↗</span></a></div>
-        <a class="back-link" href="/#games">KangJung 홈 <span aria-hidden="true">↗</span></a>
-      </section>
+      </div>
     </div>
   </main>
   <footer class="site-footer"><div class="wrap footer-inner"><span>© KangJung</span><nav><a href="/privacy">개인정보 처리방침</a><a href="mailto:aaggf1112@gmail.com">문의</a></nav></div></footer>

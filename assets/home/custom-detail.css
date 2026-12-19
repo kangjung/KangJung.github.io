@@ -1,0 +1,140 @@
+/* Shared navigation and rhythm for the standalone product pages.
+   Load after each project's own artwork and layout styles. */
+.kj-project {
+  --paper:#fff;
+  --ink:#151f2d;
+  --muted:#586677;
+  --line:#e6e9ec;
+  --kj-width:min(1120px,88%);
+  font-family:Home,Pretendard,"Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
+  letter-spacing:-.022em;
+  -webkit-font-smoothing:antialiased;
+  overflow-wrap:anywhere;
+}
+.kj-project :is(.frame,.wrap) {width:var(--kj-width)}
+.kj-project .kj-links {display:flex;align-items:center;gap:clamp(16px,2.3vw,32px)}
+.kj-project .kj-links a {display:flex;align-items:center;min-height:44px;white-space:nowrap}
+.kj-project .kj-lang + .kj-lang {margin-left:-10px;border:0;padding-left:0}
+.kj-project .hero {padding-block:clamp(38px,4.5vw,64px)}
+.kj-project .hero > * {min-width:0}
+.kj-project :is(.project-name,.game-name) {
+  display:inline-flex;
+  align-items:center;
+  gap:13px;
+  margin-bottom:26px;
+  font-size:1.25rem;
+  font-weight:790;
+  line-height:1.2;
+  letter-spacing:-.035em;
+  text-align:left;
+}
+.kj-project .game-name p {font-size:inherit}
+.kj-project .project-name small,.kj-project .game-name small {
+  display:block;margin-top:5px;
+  font-size:.83rem;letter-spacing:0;font-weight:520;color:var(--muted);
+}
+.kj-project :is(.project-name,.game-name) img {width:48px;height:48px;object-fit:contain;border-radius:12px}
+.kj-project :is(.button,.store-button,.play) {
+  min-height:50px;
+  padding:12px 22px;
+  border:0;
+  border-radius:14px;
+  font:700 1rem/1.45 Home,system-ui,sans-serif;
+  letter-spacing:-.02em;
+  box-shadow:none;
+}
+.kj-project footer nav {flex-wrap:wrap}
+.kj-project :is(.skip,.skip-link):focus {z-index:20}
+
+/* PicKip */
+.pickip {--mist:#e9f4ee;--radius:22px;color:var(--ink);background:var(--paper)}
+.pickip .hero h1 {font-size:clamp(2.65rem,5vw,4.15rem);font-weight:790;margin:0 0 22px}
+.pickip .hero-art .phone {width:min(240px,100%)}
+.pickip .phone {box-shadow:none}
+.pickip .section {padding-block:clamp(42px,5vw,72px)}
+.pickip .similar-visual {background:var(--mist)}
+.pickip .section-label {letter-spacing:.05em;font-size:.78rem}
+.pickip h2 {font-weight:750}
+.pickip:lang(ja) {letter-spacing:0}
+.pickip:lang(ja) :is(p,h1,h2,h3) {word-break:normal}
+
+/* Animal Escape */
+.animal-escape {--green:#eef6ef}
+.animal-escape h1 {font-weight:790;letter-spacing:-.047em}
+.animal-escape :is(.board-window,.ranking-note,.meadow-shot img,.screens-pair img) {border-radius:18px}
+.animal-escape .mode-grid article {border:0;padding:22px;border-radius:18px;background:#f5f7f9}
+.animal-escape .mode-grid .eyebrow {color:#3d674f;font-size:.84rem}
+.animal-escape .mode-grid {gap:16px}
+.animal-escape .store-button:hover {background:#29435e}
+
+/* Spin Harvest retains its hand-lettered title and in-game artwork. */
+.spin-harvest {background:#fff;font-size:1rem;--tomato:#b64227}
+.spin-harvest h1 {font-size:clamp(2.45rem,5vw,4rem)}
+.spin-harvest .intro {font-size:1.05rem;color:var(--muted);line-height:1.75}
+.spin-harvest :is(h2,h3,.journey strong) {
+  font-family:inherit;font-weight:765;line-height:1.35;letter-spacing:-.04em;
+}
+.spin-harvest h2 {font-size:clamp(1.55rem,2.55vw,2.05rem)}
+.spin-harvest .play {background:#b64227;color:#fff}
+.spin-harvest .play:hover {background:#9d361e}
+.spin-harvest .hero-shot>img {box-shadow:none;border:0;border-radius:22px}
+.spin-harvest .hero-shot figcaption {
+  position:static;transform:none;border:none;background:none;box-shadow:none;
+  text-align:center;padding:12px 0 0;color:var(--muted);font:500 .86rem/1.5 Home,system-ui,sans-serif;
+}
+.spin-harvest .how {background:#eff6e6;border:0}
+.spin-harvest .closing {border-radius:22px}
+.spin-harvest footer {border-top:1px solid var(--line);padding-block:24px;color:var(--muted)}
+
+/* City Heist uses a dark, cinematic palette and the game's original type. */
+.city-heist {--background:#121c29;--text:#f3f7ff;--muted:#b2bece;--rule:#344153;--accent:#f1c17a;letter-spacing:0}
+.city-heist .hero {padding-bottom:0}
+.city-heist h1 {font-size:min(18.25vw,230px);white-space:normal}
+.city-heist .hero-copy {margin-block:32px}
+.city-heist .image img {border-radius:18px}
+.city-heist .section {margin-top:clamp(56px,6vw,90px)}
+.city-heist .section-label {margin-bottom:clamp(28px,3.7vw,48px)}
+.city-heist .escape-image {width:var(--kj-width)}
+.city-heist .escape-image .frame {width:100%}
+.city-heist :is(.status,.section-label,.hero-topline,figcaption) {font-size:.74rem}
+@media (min-width:601px) {
+  .city-heist .display-heading {font-size:min(11vw,126px)}
+  .city-heist .security-heading h2,.city-heist .escape-heading h2 {font-size:min(9vw,109px)}
+  .city-heist .build-layout h2,.city-heist .job-copy h2 {font-size:min(6vw,75px)}
+}
+
+@media (max-width:1110px) {
+  .kj-project {--kj-width:90%}
+}
+@media (max-width:840px) {
+  /* Keep every jump target available without a scripted menu. */
+  .kj-project .kj-head .kj-wrap {
+    display:flex;align-items:center;flex-wrap:wrap;gap:0 14px;
+    height:auto;min-height:0;padding-block:10px 3px;
+  }
+  .kj-project .kj-head nav {display:contents}
+  .kj-project .kj-head .kj-brand {margin-right:auto}
+  .kj-project .kj-head .kj-links {
+    order:1;flex-basis:100%;flex-wrap:wrap;gap:0 clamp(14px,4.6vw,26px);
+    font-size:.875rem;font-weight:570;color:#536173;
+  }
+  .kj-project .kj-head .kj-lang + .kj-lang {margin-left:0}
+  .kj-project .hero {padding-block:32px 42px}
+  .city-heist .hero {padding-bottom:0}
+}
+@media (max-width:580px) {
+  .kj-project {--kj-width:89.3%}
+  .kj-project .kj-head .kj-wrap {gap:0 10px}
+  .kj-project .kj-head .kj-links {gap:0 15px;font-size:.8rem}
+  .kj-project .kj-head .kj-links a {min-height:40px}
+  .kj-project :is(.project-name,.game-name) {margin-bottom:21px}
+  .pickip .hero h1 {font-size:clamp(2.15rem,10vw,3rem)}
+  .spin-harvest .intro {font-size:1rem}
+  .spin-harvest footer nav {justify-content:center}
+  .city-heist .hero-topline,.city-heist .section-label {font-size:.65rem}
+}
+@media (max-width:375px) {
+  .kj-project .kj-head .kj-brand {font-size:1.23rem}
+  .kj-project .kj-head .kj-back,.kj-project .kj-head .kj-lang {font-size:.8rem}
+  .kj-project .kj-head .kj-links {gap:0 12px}
+}

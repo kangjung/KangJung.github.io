@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f3f6fb">
+  <meta name="theme-color" content="#ffffff">
   <title>구독관리 - 이거 왜 결제돼? | KangJung</title>
   <meta name="description" content="정기 결제와 지출을 확인하고 관리하는 앱">
   <link rel="canonical" href="https://kangjung.github.io/apps/why-am-i-paying/">
@@ -16,23 +16,31 @@
   <meta property="og:url" content="https://kangjung.github.io/apps/why-am-i-paying/">
   <meta property="og:image" content="https://kangjung.github.io/game/img/subscription-manager/cover.png">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="/assets/landing.css">
+  <link rel="preload" href="/assets/home/font.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/home/detail-shell.css">
+  <link rel="stylesheet" href="/assets/home/product.css">
+  <script>
+    try {
+      const theme = localStorage.getItem('color-scheme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light')
+      document.documentElement.dataset.theme = theme
+    } catch {}
+  </script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "구독관리 - 이거 왜 결제돼?", "description": "정기 결제와 지출을 확인하고 관리하는 앱", "url": "https://kangjung.github.io/apps/why-am-i-paying/", "image": "https://kangjung.github.io/game/img/subscription-manager/cover.png", "inLanguage": "ko", "author": {"@type": "Person", "name": "KangJung", "url": "https://kangjung.github.io/"}, "operatingSystem": "Android", "sameAs": ["https://play.google.com/store/apps/details?id=com.KangJung.whyamipaying", "https://m.onestore.co.kr/v2/ko-kr/app/0001006602"]}</script>
 </head>
-<body class="product-app design-ledger" style="--accent:#2559bd;--paper:#f3f6fb;--ink:#192b46">
+<body class="product-app" style="--accent:#2559bd;--tint:#f3f6fb">
   <a class="skip" href="#main">본문으로</a>
-  <header class="site-header"><div class="wrap header-inner">
-    <a class="brand product-brand" href="./"><img class="app-icon" src="/game/img/subscription-manager/icon.png" alt="" width="84" height="84"><span>구독관리 - 이거 왜 결제돼?</span></a>
+  <header class="kj-head"><div class="kj-wrap">
+    <a class="kj-brand" href="/">KangJung</a>
     <nav aria-label="페이지 이동">
-      <a href="/#apps">앱</a>
-      <a href="en/" lang="en" hreflang="en">English</a>
+      <a class="kj-back" href="/#apps">앱 목록</a>
+      <a class="kj-lang" href="en/" lang="en" hreflang="en" aria-label="English">EN</a>
     </nav>
   </div></header>
   <main id="main">
     <section class="hero wrap">
       <div class="hero-copy">
-        <p class="eyebrow">구독관리 - 이거 왜 결제돼? <span>·</span> ANDROID</p>
-        <h1>매달 나가는 돈,<br>한눈에.</h1>
+        <div class="identity"><img class="app-icon" src="/game/img/subscription-manager/icon.png" alt="" width="84" height="84"><span>앱</span></div>
+        <h1>구독관리 - 이거 왜 결제돼?</h1>
         <p class="lead">정기 결제와 지출을 확인하고 관리하는 앱</p>
         <div class="actions"><a class="store-button" href="https://play.google.com/store/apps/details?id=com.KangJung.whyamipaying" target="_blank" rel="noopener noreferrer">Google Play <span aria-hidden="true">↗</span></a><a class="store-button" href="https://m.onestore.co.kr/v2/ko-kr/app/0001006602" target="_blank" rel="noopener noreferrer">원스토어 <span aria-hidden="true">↗</span></a></div>
       </div>
@@ -44,10 +52,10 @@
       <section class="section"><h2>주요 특징</h2><ul class="features"><li>구독 및 고정 지출 빠른 등록</li><li>월간/연간 결제 주기 관리</li><li>이번 달 총 구독 지출 확인</li><li>결제일 D-day 표시</li><li>결제 캘린더로 날짜별 결제 확인</li><li>카테고리별 지출 분석</li><li>결제 당일, 전날, 3일 전 알림 설정</li><li>모든 데이터는 내 기기에만 저장</li><li>매달 어떤 구독이 결제되는지 헷갈리는 분</li><li>안 쓰는 구독을 정리하고 싶은 분</li><li>복잡한 가계부보다 가벼운 지출 관리가 필요한 분</li><li>월간 구독과 연간 구독을 한눈에 보고 싶은 분</li><li>결제일을 놓치지 않고 미리 확인하고 싶은 분</li></ul></section>
       <section class="section"><h2>화면 보기</h2><div class="gallery"><a href="/game/img/shots/why-am-i-paying/01.png" target="_blank" rel="noopener"><img src="/game/img/shots/why-am-i-paying/01.png" alt="구독관리 - 이거 왜 결제돼? screenshot 1" loading="lazy"></a><a href="/game/img/shots/why-am-i-paying/02.png" target="_blank" rel="noopener"><img src="/game/img/shots/why-am-i-paying/02.png" alt="구독관리 - 이거 왜 결제돼? screenshot 2" loading="lazy"></a><a href="/game/img/shots/why-am-i-paying/03.png" target="_blank" rel="noopener"><img src="/game/img/shots/why-am-i-paying/03.png" alt="구독관리 - 이거 왜 결제돼? screenshot 3" loading="lazy"></a><a href="/game/img/shots/why-am-i-paying/04.png" target="_blank" rel="noopener"><img src="/game/img/shots/why-am-i-paying/04.png" alt="구독관리 - 이거 왜 결제돼? screenshot 4" loading="lazy"></a><a href="/game/img/shots/why-am-i-paying/05.png" target="_blank" rel="noopener"><img src="/game/img/shots/why-am-i-paying/05.png" alt="구독관리 - 이거 왜 결제돼? screenshot 5" loading="lazy"></a><a href="/game/img/shots/why-am-i-paying/06.png" target="_blank" rel="noopener"><img src="/game/img/shots/why-am-i-paying/06.png" alt="구독관리 - 이거 왜 결제돼? screenshot 6" loading="lazy"></a></div></section>
       
-      <section class="closing"><p class="eyebrow">구독관리 - 이거 왜 결제돼?</p><h2>지금 시작해 보세요.</h2>
+      <div class="closing">
+        <a class="back-link" href="/#apps"><span aria-hidden="true">←</span> 앱 목록</a>
         <div class="actions"><a class="store-button" href="https://play.google.com/store/apps/details?id=com.KangJung.whyamipaying" target="_blank" rel="noopener noreferrer">Google Play <span aria-hidden="true">↗</span></a><a class="store-button" href="https://m.onestore.co.kr/v2/ko-kr/app/0001006602" target="_blank" rel="noopener noreferrer">원스토어 <span aria-hidden="true">↗</span></a></div>
-        <a class="back-link" href="/#apps">KangJung 홈 <span aria-hidden="true">↗</span></a>
-      </section>
+      </div>
     </div>
   </main>
   <footer class="site-footer"><div class="wrap footer-inner"><span>© KangJung</span><nav><a href="/privacy">개인정보 처리방침</a><a href="mailto:aaggf1112@gmail.com">문의</a></nav></div></footer>

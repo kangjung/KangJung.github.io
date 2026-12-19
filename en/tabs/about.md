@@ -6,20 +6,8 @@ img: ":about.jpg"
 on_site_search_exclude: true
 ---
 
-Hi, I'm **KangJung** — someone who keeps making things.
+I’m KangJung. I’ve worked as a web developer since 2017.
 
-I've been working as a **web developer since February 2017.** The games, apps, and tools
-here are **personal hobby projects**, separate from my day job. I mostly make **simple little
-things I just feel like trying out** — less about polish, more about getting something made
-and out there.
+In my spare time, I make apps and games, draw pixel art and create animal emoticons.
 
-## What I make
-
-- **Games** — casual & puzzle games in Unity and HTML5 (ZigZag RABBIT, Planet Game, 1010!, and more)
-- **Apps** — small, practical Android apps like Emotion Calendar, D-Day, and quick-memo tools
-- **Web tools** — things that run right in the browser (background remover, DevBox, etc.)
-
-I'm also really into **pixel art** these days, poking at it bit by bit.
-
-I write up what I learn at dev conferences and events
-on my [blog]({{ site.baseurl }}/en/tabs/blog/).
+I write about development and conferences [on my blog](/en/tabs/blog/).

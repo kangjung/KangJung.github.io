@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#10271f">
+  <meta name="theme-color" content="#ffffff">
   <title>WorldCup IF Coach | KangJung</title>
   <meta name="description" content="An interactive football manager simulation where you select players, formations, and tactics.">
   <link rel="canonical" href="https://kangjung.github.io/games/worldcup-if-coach/en/">
@@ -16,23 +16,31 @@
   <meta property="og:url" content="https://kangjung.github.io/games/worldcup-if-coach/en/">
   <meta property="og:image" content="https://worldcup-if-coach.netlify.app/favicon.svg">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="/assets/landing.css">
+  <link rel="preload" href="/assets/home/font.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/home/detail-shell.css">
+  <link rel="stylesheet" href="/assets/home/product.css">
+  <script>
+    try {
+      const theme = localStorage.getItem('color-scheme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light')
+      document.documentElement.dataset.theme = theme
+    } catch {}
+  </script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoGame", "name": "WorldCup IF Coach", "description": "An interactive football manager simulation where you select players, formations, and tactics.", "url": "https://kangjung.github.io/games/worldcup-if-coach/en/", "image": "https://worldcup-if-coach.netlify.app/favicon.svg", "inLanguage": "en", "author": {"@type": "Person", "name": "KangJung", "url": "https://kangjung.github.io/"}, "sameAs": ["https://worldcup-if-coach.netlify.app/", "https://github.com/kangjung/worldcup-if-coach"]}</script>
 </head>
-<body class="product-game design-stadium" style="--accent:#b6f06a;--paper:#10271f;--ink:#f0f7ec">
+<body class="product-game" style="--accent:#b6f06a;--tint:#10271f">
   <a class="skip" href="#main">Skip to content</a>
-  <header class="site-header"><div class="wrap header-inner">
-    <a class="brand product-brand" href="./"><img class="app-icon" src="https://worldcup-if-coach.netlify.app/favicon.svg" alt="" width="84" height="84"><span>WorldCup IF Coach</span></a>
+  <header class="kj-head"><div class="kj-wrap">
+    <a class="kj-brand" href="/en/">KangJung</a>
     <nav aria-label="Page navigation">
-      <a href="/en/#games">Games</a>
-      <a href="../" lang="ko" hreflang="ko">한국어</a>
+      <a class="kj-back" href="/en/#games">All games</a>
+      <a class="kj-lang" href="../" lang="ko" hreflang="ko" aria-label="한국어">KO</a>
     </nav>
   </div></header>
   <main id="main">
     <section class="hero wrap">
       <div class="hero-copy">
-        <p class="eyebrow">WorldCup IF Coach <span>·</span> PLAY BY KANGJUNG</p>
-        <h1>Pick the team.<br>Make the call.</h1>
+        <div class="identity"><img class="app-icon" src="https://worldcup-if-coach.netlify.app/favicon.svg" alt="" width="84" height="84"><span>Games</span></div>
+        <h1>WorldCup IF Coach</h1>
         <p class="lead">An interactive football manager simulation where you select players, formations, and tactics.</p>
         <div class="actions"><a class="store-button" href="https://worldcup-if-coach.netlify.app/" target="_blank" rel="noopener noreferrer">Play <span aria-hidden="true">↗</span></a><a class="store-button" href="https://github.com/kangjung/worldcup-if-coach" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a></div>
       </div>
@@ -44,10 +52,10 @@
       <section class="section"><h2>Highlights</h2><ul class="features"><li>Choose from 48 teams and their national-team players</li><li>Drag-and-drop tactical board and formation setup</li><li>Tactics-driven match simulation with live manager interventions</li><li>Post-match manager report and highlights</li></ul></section>
       
       <section class="section"><h2>Gameplay video</h2><div class="video"><iframe src="https://www.youtube-nocookie.com/embed/emd5swP52Rw" title="WorldCup IF Coach" loading="lazy" allowfullscreen></iframe></div></section>
-      <section class="closing"><p class="eyebrow">WorldCup IF Coach</p><h2>Make it yours.</h2>
+      <div class="closing">
+        <a class="back-link" href="/en/#games"><span aria-hidden="true">←</span> All games</a>
         <div class="actions"><a class="store-button" href="https://worldcup-if-coach.netlify.app/" target="_blank" rel="noopener noreferrer">Play <span aria-hidden="true">↗</span></a><a class="store-button" href="https://github.com/kangjung/worldcup-if-coach" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a></div>
-        <a class="back-link" href="/en/#games">KangJung home <span aria-hidden="true">↗</span></a>
-      </section>
+      </div>
     </div>
   </main>
   <footer class="site-footer"><div class="wrap footer-inner"><span>© KangJung</span><nav><a href="mailto:aaggf1112@gmail.com">Contact</a></nav></div></footer>

@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#14162e">
+  <meta name="theme-color" content="#ffffff">
   <title>Planet Game | KangJung</title>
   <meta name="description" content="Puzzle game: A game where you collide planets to create bigger planets.">
   <link rel="canonical" href="https://kangjung.github.io/games/planet-game/en/">
@@ -16,23 +16,31 @@
   <meta property="og:url" content="https://kangjung.github.io/games/planet-game/en/">
   <meta property="og:image" content="https://kangjung.github.io/game/img/planet.png">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="/assets/landing.css">
+  <link rel="preload" href="/assets/home/font.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/home/detail-shell.css">
+  <link rel="stylesheet" href="/assets/home/product.css">
+  <script>
+    try {
+      const theme = localStorage.getItem('color-scheme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light')
+      document.documentElement.dataset.theme = theme
+    } catch {}
+  </script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoGame", "name": "Planet Game", "description": "Puzzle game: A game where you collide planets to create bigger planets.", "url": "https://kangjung.github.io/games/planet-game/en/", "image": "https://kangjung.github.io/game/img/planet.png", "inLanguage": "en", "author": {"@type": "Person", "name": "KangJung", "url": "https://kangjung.github.io/"}, "sameAs": ["https://play.google.com/store/apps/details?id=com.Kangjung.PlanetGame", "https://m.onestore.co.kr/mobilepoc/apps/appsDetail.omp?prodId=0000773862", "https://store.Whale.naver.com/detail/ndojlolokbmkbadhmmjdndmlaegjhlni", "https://kangjung.itch.io/planet-game"]}</script>
 </head>
-<body class="product-game design-cosmos" style="--accent:#c4b0ff;--paper:#14162e;--ink:#f2edff">
+<body class="product-game" style="--accent:#c4b0ff;--tint:#14162e">
   <a class="skip" href="#main">Skip to content</a>
-  <header class="site-header"><div class="wrap header-inner">
-    <a class="brand product-brand" href="./"><img class="app-icon" src="/game/img/icon2.png" alt="" width="84" height="84"><span>Planet Game</span></a>
+  <header class="kj-head"><div class="kj-wrap">
+    <a class="kj-brand" href="/en/">KangJung</a>
     <nav aria-label="Page navigation">
-      <a href="/en/#games">Games</a>
-      <a href="../" lang="ko" hreflang="ko">한국어</a>
+      <a class="kj-back" href="/en/#games">All games</a>
+      <a class="kj-lang" href="../" lang="ko" hreflang="ko" aria-label="한국어">KO</a>
     </nav>
   </div></header>
   <main id="main">
     <section class="hero wrap">
       <div class="hero-copy">
-        <p class="eyebrow">Planet Game <span>·</span> PLAY BY KANGJUNG</p>
-        <h1>Small planets.<br>Bigger possibilities.</h1>
+        <div class="identity"><img class="app-icon" src="/game/img/icon2.png" alt="" width="84" height="84"><span>Games</span></div>
+        <h1>Planet Game</h1>
         <p class="lead">Puzzle game: A game where you collide planets to create bigger planets.</p>
         <div class="actions"><a class="store-button" href="https://play.google.com/store/apps/details?id=com.Kangjung.PlanetGame" target="_blank" rel="noopener noreferrer">Google Play <span aria-hidden="true">↗</span></a><a class="store-button" href="https://m.onestore.co.kr/mobilepoc/apps/appsDetail.omp?prodId=0000773862" target="_blank" rel="noopener noreferrer">원스토어 <span aria-hidden="true">↗</span></a><a class="store-button" href="https://store.Whale.naver.com/detail/ndojlolokbmkbadhmmjdndmlaegjhlni" target="_blank" rel="noopener noreferrer">Whale Store <span aria-hidden="true">↗</span></a><a class="store-button" href="https://kangjung.itch.io/planet-game" target="_blank" rel="noopener noreferrer">itch.io <span aria-hidden="true">↗</span></a></div>
       </div>
@@ -44,10 +52,10 @@
       
       
       <section class="section"><h2>Gameplay video</h2><div class="video"><iframe src="https://www.youtube-nocookie.com/embed/xMWiHdya8hE" title="Planet Game" loading="lazy" allowfullscreen></iframe></div></section>
-      <section class="closing"><p class="eyebrow">Planet Game</p><h2>Make it yours.</h2>
+      <div class="closing">
+        <a class="back-link" href="/en/#games"><span aria-hidden="true">←</span> All games</a>
         <div class="actions"><a class="store-button" href="https://play.google.com/store/apps/details?id=com.Kangjung.PlanetGame" target="_blank" rel="noopener noreferrer">Google Play <span aria-hidden="true">↗</span></a><a class="store-button" href="https://m.onestore.co.kr/mobilepoc/apps/appsDetail.omp?prodId=0000773862" target="_blank" rel="noopener noreferrer">원스토어 <span aria-hidden="true">↗</span></a><a class="store-button" href="https://store.Whale.naver.com/detail/ndojlolokbmkbadhmmjdndmlaegjhlni" target="_blank" rel="noopener noreferrer">Whale Store <span aria-hidden="true">↗</span></a><a class="store-button" href="https://kangjung.itch.io/planet-game" target="_blank" rel="noopener noreferrer">itch.io <span aria-hidden="true">↗</span></a></div>
-        <a class="back-link" href="/en/#games">KangJung home <span aria-hidden="true">↗</span></a>
-      </section>
+      </div>
     </div>
   </main>
   <footer class="site-footer"><div class="wrap footer-inner"><span>© KangJung</span><nav><a href="/privacy">Privacy policy</a><a href="mailto:aaggf1112@gmail.com">Contact</a></nav></div></footer>

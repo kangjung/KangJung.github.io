@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f5f4e9">
+  <meta name="theme-color" content="#ffffff">
   <title>lllilll | KangJung</title>
   <meta name="description" content="Puzzle game: Find the different letter among similar ones in 20 seconds.">
   <link rel="canonical" href="https://kangjung.github.io/games/lllilll/en/">
@@ -16,23 +16,31 @@
   <meta property="og:url" content="https://kangjung.github.io/games/lllilll/en/">
   <meta property="og:image" content="https://kangjung.github.io/game/img/lllilll.png">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="/assets/landing.css">
+  <link rel="preload" href="/assets/home/font.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/home/detail-shell.css">
+  <link rel="stylesheet" href="/assets/home/product.css">
+  <script>
+    try {
+      const theme = localStorage.getItem('color-scheme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light')
+      document.documentElement.dataset.theme = theme
+    } catch {}
+  </script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoGame", "name": "lllilll", "description": "Puzzle game: Find the different letter among similar ones in 20 seconds.", "url": "https://kangjung.github.io/games/lllilll/en/", "image": "https://kangjung.github.io/game/img/lllilll.png", "inLanguage": "en", "author": {"@type": "Person", "name": "KangJung", "url": "https://kangjung.github.io/"}, "sameAs": ["https://store.Whale.naver.com/detail/fkhebjhhenkphijnbnilkgjibllcjahk", "https://kangjung.itch.io/lllilll-game"]}</script>
 </head>
-<body class="product-game design-type" style="--accent:#172d38;--paper:#f5f4e9;--ink:#172d38">
+<body class="product-game" style="--accent:#172d38;--tint:#f5f4e9">
   <a class="skip" href="#main">Skip to content</a>
-  <header class="site-header"><div class="wrap header-inner">
-    <a class="brand product-brand" href="./"><img class="app-icon" src="/game/img/icon4.png" alt="" width="84" height="84"><span>lllilll</span></a>
+  <header class="kj-head"><div class="kj-wrap">
+    <a class="kj-brand" href="/en/">KangJung</a>
     <nav aria-label="Page navigation">
-      <a href="/en/#games">Games</a>
-      <a href="../" lang="ko" hreflang="ko">한국어</a>
+      <a class="kj-back" href="/en/#games">All games</a>
+      <a class="kj-lang" href="../" lang="ko" hreflang="ko" aria-label="한국어">KO</a>
     </nav>
   </div></header>
   <main id="main">
     <section class="hero wrap">
       <div class="hero-copy">
-        <p class="eyebrow">lllilll <span>·</span> PLAY BY KANGJUNG</p>
-        <h1>lllilll<br>Spot the odd one.</h1>
+        <div class="identity"><img class="app-icon" src="/game/img/icon4.png" alt="" width="84" height="84"><span>Games</span></div>
+        <h1>lllilll</h1>
         <p class="lead">Puzzle game: Find the different letter among similar ones in 20 seconds.</p>
         <div class="actions"><a class="store-button" href="https://store.Whale.naver.com/detail/fkhebjhhenkphijnbnilkgjibllcjahk" target="_blank" rel="noopener noreferrer">Whale Store <span aria-hidden="true">↗</span></a><a class="store-button" href="https://kangjung.itch.io/lllilll-game" target="_blank" rel="noopener noreferrer">itch.io <span aria-hidden="true">↗</span></a></div>
       </div>
@@ -44,10 +52,10 @@
       
       
       <section class="section"><h2>Gameplay video</h2><div class="video"><iframe src="https://www.youtube-nocookie.com/embed/3MMABkxD55s" title="lllilll" loading="lazy" allowfullscreen></iframe></div></section>
-      <section class="closing"><p class="eyebrow">lllilll</p><h2>Make it yours.</h2>
+      <div class="closing">
+        <a class="back-link" href="/en/#games"><span aria-hidden="true">←</span> All games</a>
         <div class="actions"><a class="store-button" href="https://store.Whale.naver.com/detail/fkhebjhhenkphijnbnilkgjibllcjahk" target="_blank" rel="noopener noreferrer">Whale Store <span aria-hidden="true">↗</span></a><a class="store-button" href="https://kangjung.itch.io/lllilll-game" target="_blank" rel="noopener noreferrer">itch.io <span aria-hidden="true">↗</span></a></div>
-        <a class="back-link" href="/en/#games">KangJung home <span aria-hidden="true">↗</span></a>
-      </section>
+      </div>
     </div>
   </main>
   <footer class="site-footer"><div class="wrap footer-inner"><span>© KangJung</span><nav><a href="mailto:aaggf1112@gmail.com">Contact</a></nav></div></footer>

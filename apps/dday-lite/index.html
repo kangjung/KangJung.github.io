@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#fff7f5">
+  <meta name="theme-color" content="#ffffff">
   <title>D-Day Lite | KangJung</title>
   <meta name="description" content="중요한 날짜와 디데이를 간편하게 관리하는 앱">
   <link rel="canonical" href="https://kangjung.github.io/apps/dday-lite/">
@@ -16,23 +16,31 @@
   <meta property="og:url" content="https://kangjung.github.io/apps/dday-lite/">
   <meta property="og:image" content="https://kangjung.github.io/game/img/dday-lite/cover.png">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="/assets/landing.css">
+  <link rel="preload" href="/assets/home/font.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/home/detail-shell.css">
+  <link rel="stylesheet" href="/assets/home/product.css">
+  <script>
+    try {
+      const theme = localStorage.getItem('color-scheme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light')
+      document.documentElement.dataset.theme = theme
+    } catch {}
+  </script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "D-Day Lite", "description": "중요한 날짜와 디데이를 간편하게 관리하는 앱", "url": "https://kangjung.github.io/apps/dday-lite/", "image": "https://kangjung.github.io/game/img/dday-lite/cover.png", "inLanguage": "ko", "author": {"@type": "Person", "name": "KangJung", "url": "https://kangjung.github.io/"}, "operatingSystem": "Android", "sameAs": ["https://play.google.com/store/apps/details?id=com.KangJung.ddaylite", "https://m.onestore.co.kr/v2/ko-kr/app/0001006001"]}</script>
 </head>
-<body class="product-app design-memory" style="--accent:#a74468;--paper:#fff7f5;--ink:#3e2831">
+<body class="product-app" style="--accent:#a74468;--tint:#fff7f5">
   <a class="skip" href="#main">본문으로</a>
-  <header class="site-header"><div class="wrap header-inner">
-    <a class="brand product-brand" href="./"><img class="app-icon" src="/game/img/dday-lite/icon.png" alt="" width="84" height="84"><span>D-Day Lite</span></a>
+  <header class="kj-head"><div class="kj-wrap">
+    <a class="kj-brand" href="/">KangJung</a>
     <nav aria-label="페이지 이동">
-      <a href="/#apps">앱</a>
-      <a href="en/" lang="en" hreflang="en">English</a>
+      <a class="kj-back" href="/#apps">앱 목록</a>
+      <a class="kj-lang" href="en/" lang="en" hreflang="en" aria-label="English">EN</a>
     </nav>
   </div></header>
   <main id="main">
     <section class="hero wrap">
       <div class="hero-copy">
-        <p class="eyebrow">D-Day Lite <span>·</span> ANDROID</p>
-        <h1>기다리는 날도,<br>기억하는 날도.</h1>
+        <div class="identity"><img class="app-icon" src="/game/img/dday-lite/icon.png" alt="" width="84" height="84"><span>앱</span></div>
+        <h1>D-Day Lite</h1>
         <p class="lead">중요한 날짜와 디데이를 간편하게 관리하는 앱</p>
         <div class="actions"><a class="store-button" href="https://play.google.com/store/apps/details?id=com.KangJung.ddaylite" target="_blank" rel="noopener noreferrer">Google Play <span aria-hidden="true">↗</span></a><a class="store-button" href="https://m.onestore.co.kr/v2/ko-kr/app/0001006001" target="_blank" rel="noopener noreferrer">원스토어 <span aria-hidden="true">↗</span></a></div>
       </div>
@@ -44,10 +52,10 @@
       <section class="section"><h2>주요 특징</h2><ul class="features"><li>D-Day 및 D+ 자동 계산</li><li>기념일, 생일, 목표, 여행, 추모일 카테고리 지원</li><li>매년 반복되는 생일과 기념일 관리</li><li>사진 또는 그라데이션 배경 카드</li><li>홈 화면 위젯으로 대표 D-Day 확인</li><li>잠금화면 D-Day 알림 지원</li><li>로컬 알림 리마인더</li><li>기기 내 로컬 저장</li><li>백업 및 복원 지원</li><li>라이트/다크 테마</li><li>한국어와 영어 지원</li></ul></section>
       <section class="section"><h2>화면 보기</h2><div class="gallery"><a href="/game/img/shots/dday-lite/01_home.png" target="_blank" rel="noopener"><img src="/game/img/shots/dday-lite/01_home.png" alt="D-Day Lite screenshot 1" loading="lazy"></a><a href="/game/img/shots/dday-lite/02_detail.png" target="_blank" rel="noopener"><img src="/game/img/shots/dday-lite/02_detail.png" alt="D-Day Lite screenshot 2" loading="lazy"></a><a href="/game/img/shots/dday-lite/03_add_event.png" target="_blank" rel="noopener"><img src="/game/img/shots/dday-lite/03_add_event.png" alt="D-Day Lite screenshot 3" loading="lazy"></a><a href="/game/img/shots/dday-lite/04_statistics.png" target="_blank" rel="noopener"><img src="/game/img/shots/dday-lite/04_statistics.png" alt="D-Day Lite screenshot 4" loading="lazy"></a><a href="/game/img/shots/dday-lite/05_settings.png" target="_blank" rel="noopener"><img src="/game/img/shots/dday-lite/05_settings.png" alt="D-Day Lite screenshot 5" loading="lazy"></a></div></section>
       
-      <section class="closing"><p class="eyebrow">D-Day Lite</p><h2>지금 시작해 보세요.</h2>
+      <div class="closing">
+        <a class="back-link" href="/#apps"><span aria-hidden="true">←</span> 앱 목록</a>
         <div class="actions"><a class="store-button" href="https://play.google.com/store/apps/details?id=com.KangJung.ddaylite" target="_blank" rel="noopener noreferrer">Google Play <span aria-hidden="true">↗</span></a><a class="store-button" href="https://m.onestore.co.kr/v2/ko-kr/app/0001006001" target="_blank" rel="noopener noreferrer">원스토어 <span aria-hidden="true">↗</span></a></div>
-        <a class="back-link" href="/#apps">KangJung 홈 <span aria-hidden="true">↗</span></a>
-      </section>
+      </div>
     </div>
   </main>
   <footer class="site-footer"><div class="wrap footer-inner"><span>© KangJung</span><nav><a href="/privacy">개인정보 처리방침</a><a href="mailto:aaggf1112@gmail.com">문의</a></nav></div></footer>

@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#fff7f5">
+  <meta name="theme-color" content="#ffffff">
   <title>D-Day Lite | KangJung</title>
   <meta name="description" content="An app for easily managing important dates and D-Day countdowns.">
   <link rel="canonical" href="https://kangjung.github.io/apps/dday-lite/en/">
@@ -16,23 +16,31 @@
   <meta property="og:url" content="https://kangjung.github.io/apps/dday-lite/en/">
   <meta property="og:image" content="https://kangjung.github.io/game/img/dday-lite/cover.png">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="/assets/landing.css">
+  <link rel="preload" href="/assets/home/font.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/home/detail-shell.css">
+  <link rel="stylesheet" href="/assets/home/product.css">
+  <script>
+    try {
+      const theme = localStorage.getItem('color-scheme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light')
+      document.documentElement.dataset.theme = theme
+    } catch {}
+  </script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "D-Day Lite", "description": "An app for easily managing important dates and D-Day countdowns.", "url": "https://kangjung.github.io/apps/dday-lite/en/", "image": "https://kangjung.github.io/game/img/dday-lite/cover.png", "inLanguage": "en", "author": {"@type": "Person", "name": "KangJung", "url": "https://kangjung.github.io/"}, "operatingSystem": "Android", "sameAs": ["https://play.google.com/store/apps/details?id=com.KangJung.ddaylite", "https://m.onestore.co.kr/v2/ko-kr/app/0001006001"]}</script>
 </head>
-<body class="product-app design-memory" style="--accent:#a74468;--paper:#fff7f5;--ink:#3e2831">
+<body class="product-app" style="--accent:#a74468;--tint:#fff7f5">
   <a class="skip" href="#main">Skip to content</a>
-  <header class="site-header"><div class="wrap header-inner">
-    <a class="brand product-brand" href="./"><img class="app-icon" src="/game/img/dday-lite/icon.png" alt="" width="84" height="84"><span>D-Day Lite</span></a>
+  <header class="kj-head"><div class="kj-wrap">
+    <a class="kj-brand" href="/en/">KangJung</a>
     <nav aria-label="Page navigation">
-      <a href="/en/#apps">Apps</a>
-      <a href="../" lang="ko" hreflang="ko">한국어</a>
+      <a class="kj-back" href="/en/#apps">All apps</a>
+      <a class="kj-lang" href="../" lang="ko" hreflang="ko" aria-label="한국어">KO</a>
     </nav>
   </div></header>
   <main id="main">
     <section class="hero wrap">
       <div class="hero-copy">
-        <p class="eyebrow">D-Day Lite <span>·</span> ANDROID</p>
-        <h1>Days to anticipate.<br>Days to remember.</h1>
+        <div class="identity"><img class="app-icon" src="/game/img/dday-lite/icon.png" alt="" width="84" height="84"><span>Apps</span></div>
+        <h1>D-Day Lite</h1>
         <p class="lead">An app for easily managing important dates and D-Day countdowns.</p>
         <div class="actions"><a class="store-button" href="https://play.google.com/store/apps/details?id=com.KangJung.ddaylite" target="_blank" rel="noopener noreferrer">Google Play <span aria-hidden="true">↗</span></a><a class="store-button" href="https://m.onestore.co.kr/v2/ko-kr/app/0001006001" target="_blank" rel="noopener noreferrer">원스토어 <span aria-hidden="true">↗</span></a></div>
       </div>
@@ -44,10 +52,10 @@
       <section class="section"><h2>Highlights</h2><ul class="features"><li>Automatic D-Day and D+ day counting</li><li>Categories for love, birthdays, goals, travel, memorial days, and custom events</li><li>Yearly repeat support for anniversaries and birthdays</li><li>Gradient and photo backgrounds</li><li>Notes and personal memos</li><li>Local reminder notifications</li><li>Home screen widgets</li><li>Lock screen D-Day notification</li><li>Light and dark themes</li><li>Backup and restore</li><li>Korean and English language support</li><li>Offline-first local storage</li></ul></section>
       <section class="section"><h2>Screenshots</h2><div class="gallery"><a href="/game/img/shots/dday-lite/01_home.png" target="_blank" rel="noopener"><img src="/game/img/shots/dday-lite/01_home.png" alt="D-Day Lite screenshot 1" loading="lazy"></a><a href="/game/img/shots/dday-lite/02_detail.png" target="_blank" rel="noopener"><img src="/game/img/shots/dday-lite/02_detail.png" alt="D-Day Lite screenshot 2" loading="lazy"></a><a href="/game/img/shots/dday-lite/03_add_event.png" target="_blank" rel="noopener"><img src="/game/img/shots/dday-lite/03_add_event.png" alt="D-Day Lite screenshot 3" loading="lazy"></a><a href="/game/img/shots/dday-lite/04_statistics.png" target="_blank" rel="noopener"><img src="/game/img/shots/dday-lite/04_statistics.png" alt="D-Day Lite screenshot 4" loading="lazy"></a><a href="/game/img/shots/dday-lite/05_settings.png" target="_blank" rel="noopener"><img src="/game/img/shots/dday-lite/05_settings.png" alt="D-Day Lite screenshot 5" loading="lazy"></a></div></section>
       
-      <section class="closing"><p class="eyebrow">D-Day Lite</p><h2>Make it yours.</h2>
+      <div class="closing">
+        <a class="back-link" href="/en/#apps"><span aria-hidden="true">←</span> All apps</a>
         <div class="actions"><a class="store-button" href="https://play.google.com/store/apps/details?id=com.KangJung.ddaylite" target="_blank" rel="noopener noreferrer">Google Play <span aria-hidden="true">↗</span></a><a class="store-button" href="https://m.onestore.co.kr/v2/ko-kr/app/0001006001" target="_blank" rel="noopener noreferrer">원스토어 <span aria-hidden="true">↗</span></a></div>
-        <a class="back-link" href="/en/#apps">KangJung home <span aria-hidden="true">↗</span></a>
-      </section>
+      </div>
     </div>
   </main>
   <footer class="site-footer"><div class="wrap footer-inner"><span>© KangJung</span><nav><a href="/privacy">Privacy policy</a><a href="mailto:aaggf1112@gmail.com">Contact</a></nav></div></footer>

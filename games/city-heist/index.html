@@ -8,15 +8,20 @@
   <title>City Heist — A game by KangJung</title>
   <link rel="preload" href="./fonts/Anton-Regular.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="stylesheet" href="./style.css">
+  <link rel="preload" href="/assets/home/font.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/home/detail-shell.css">
+  <link rel="stylesheet" href="/assets/home/custom-detail.css">
 </head>
-<body>
+<body class="kj-project city-heist">
   <a class="skip-link" href="#game">Skip to game</a>
-  <header class="navigation frame">
-    <a class="wordmark" href="/">← KANGJUNG</a>
-    <nav aria-label="Main navigation">
-      <a href="#game">GAME</a>
-      <a href="#about">ABOUT</a>
-    </nav>
+  <header class="kj-head">
+    <div class="kj-wrap">
+      <a class="kj-brand" href="/en/">KangJung</a>
+      <nav aria-label="Page navigation">
+        <a class="kj-back" href="/en/#games">All games</a>
+        <span class="kj-links"><a href="#game">Game</a><a href="#about">About</a></span>
+      </nav>
+    </div>
   </header>
 
   <main id="game">
@@ -144,7 +149,7 @@
 
   <footer class="footer frame">
     <div><a class="footer-title" href="#game">CITY HEIST</a><p>A game project by KangJung</p></div>
-    <a class="back-link" href="/">Back to KangJung.github.io <span aria-hidden="true">↗</span></a>
+    <a class="back-link" href="/en/">Back to KangJung.github.io <span aria-hidden="true">↗</span></a>
   </footer>
 </body>
 </html>

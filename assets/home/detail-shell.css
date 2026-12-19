@@ -1,0 +1,78 @@
+@font-face {
+  font-family:Home;
+  src:url(font.woff2) format("woff2");
+  font-weight:45 920;
+  font-display:swap;
+}
+.kj-head {
+  position:relative;
+  z-index:4;
+  background:var(--kj-header,#fff);
+  color:var(--kj-text,#151f2d);
+  font:600 1rem/1.5 Home,Pretendard,"Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
+  letter-spacing:-.025em;
+  border:0;
+  margin:0;
+  padding:0;
+}
+.kj-head .kj-wrap {
+  box-sizing:border-box;
+  width:min(1120px,88%);
+  margin-inline:auto;
+  display:flex;
+  align-items:center;
+  min-height:76px;
+  gap:24px;
+}
+.kj-head a {
+  color:inherit;
+  display:inline-flex;
+  align-items:center;
+  text-decoration:none;
+  text-transform:none;
+  min-height:44px;
+  transition:color .16s;
+}
+.kj-head .kj-brand {
+  margin-right:auto;
+  font-size:1.48rem;
+  font-weight:830;
+  line-height:1;
+  letter-spacing:-.048em;
+}
+.kj-head nav {
+  display:flex;
+  gap:clamp(18px,2.4vw,36px);
+  align-items:center;
+  color:inherit;
+  font:inherit;
+  letter-spacing:inherit;
+}
+.kj-head .kj-lang {
+  font-size:.9rem;
+  font-weight:720;
+  letter-spacing:0;
+  padding-left:20px;
+  position:relative;
+}
+.kj-head .kj-back ~ .kj-lang:not(.kj-lang + .kj-lang)::before {
+  content:"";
+  position:absolute;
+  left:0;
+  height:16px;
+  border-left:1px solid var(--kj-edge,#d9dee4);
+}
+.kj-head a:is(:hover,:focus-visible) {color:var(--kj-hover,#1860c8)}
+@media (max-width:1110px) {
+  .kj-head .kj-wrap {width:90%}
+}
+@media (max-width:840px) {
+  .kj-head .kj-wrap {min-height:64px;gap:14px}
+  .kj-head .kj-brand {font-size:1.33rem}
+  .kj-head nav {font-size:.925rem}
+  .kj-head .kj-lang {padding-left:14px}
+}
+@media (max-width:580px) {
+  .kj-head .kj-wrap {width:89.3%}
+  .kj-head nav {gap:13px}
+}

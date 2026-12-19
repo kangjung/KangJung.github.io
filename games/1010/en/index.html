@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f3f8fc">
+  <meta name="theme-color" content="#ffffff">
   <title>1010! | KangJung</title>
   <meta name="description" content="Puzzle game: Place blocks and clear lines in a 10x10 grid.">
   <link rel="canonical" href="https://kangjung.github.io/games/1010/en/">
@@ -16,23 +16,31 @@
   <meta property="og:url" content="https://kangjung.github.io/games/1010/en/">
   <meta property="og:image" content="https://kangjung.github.io/game/img/1010.png">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="/assets/landing.css">
+  <link rel="preload" href="/assets/home/font.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/home/detail-shell.css">
+  <link rel="stylesheet" href="/assets/home/product.css">
+  <script>
+    try {
+      const theme = localStorage.getItem('color-scheme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light')
+      document.documentElement.dataset.theme = theme
+    } catch {}
+  </script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoGame", "name": "1010!", "description": "Puzzle game: Place blocks and clear lines in a 10x10 grid.", "url": "https://kangjung.github.io/games/1010/en/", "image": "https://kangjung.github.io/game/img/1010.png", "inLanguage": "en", "author": {"@type": "Person", "name": "KangJung", "url": "https://kangjung.github.io/"}, "sameAs": ["https://play.google.com/store/apps/details?id=com.KangJung.game_1010", "https://m.onestore.co.kr/ko-kr/apps/appsDetail.omp?prodId=0000780009", "https://store.Whale.naver.com/detail/mfcecojaaoogjnjbnkodlgecefbminic", "https://kangjung.itch.io/1010"]}</script>
 </head>
-<body class="product-game design-blocks" style="--accent:#2b64a0;--paper:#f3f8fc;--ink:#20384c">
+<body class="product-game" style="--accent:#2b64a0;--tint:#f3f8fc">
   <a class="skip" href="#main">Skip to content</a>
-  <header class="site-header"><div class="wrap header-inner">
-    <a class="brand product-brand" href="./"><img class="app-icon" src="/game/img/icon3.png" alt="" width="84" height="84"><span>1010!</span></a>
+  <header class="kj-head"><div class="kj-wrap">
+    <a class="kj-brand" href="/en/">KangJung</a>
     <nav aria-label="Page navigation">
-      <a href="/en/#games">Games</a>
-      <a href="../" lang="ko" hreflang="ko">한국어</a>
+      <a class="kj-back" href="/en/#games">All games</a>
+      <a class="kj-lang" href="../" lang="ko" hreflang="ko" aria-label="한국어">KO</a>
     </nav>
   </div></header>
   <main id="main">
     <section class="hero wrap">
       <div class="hero-copy">
-        <p class="eyebrow">1010! <span>·</span> PLAY BY KANGJUNG</p>
-        <h1>Ten by ten.<br>Where next?</h1>
+        <div class="identity"><img class="app-icon" src="/game/img/icon3.png" alt="" width="84" height="84"><span>Games</span></div>
+        <h1>1010!</h1>
         <p class="lead">Puzzle game: Place blocks and clear lines in a 10x10 grid.</p>
         <div class="actions"><a class="store-button" href="https://play.google.com/store/apps/details?id=com.KangJung.game_1010" target="_blank" rel="noopener noreferrer">Google Play <span aria-hidden="true">↗</span></a><a class="store-button" href="https://m.onestore.co.kr/ko-kr/apps/appsDetail.omp?prodId=0000780009" target="_blank" rel="noopener noreferrer">원스토어 <span aria-hidden="true">↗</span></a><a class="store-button" href="https://store.Whale.naver.com/detail/mfcecojaaoogjnjbnkodlgecefbminic" target="_blank" rel="noopener noreferrer">Whale Store <span aria-hidden="true">↗</span></a><a class="store-button" href="https://kangjung.itch.io/1010" target="_blank" rel="noopener noreferrer">itch.io <span aria-hidden="true">↗</span></a></div>
       </div>
@@ -44,10 +52,10 @@
       
       
       <section class="section"><h2>Gameplay video</h2><div class="video"><iframe src="https://www.youtube-nocookie.com/embed/4Ac09UTo0hk" title="1010!" loading="lazy" allowfullscreen></iframe></div></section>
-      <section class="closing"><p class="eyebrow">1010!</p><h2>Make it yours.</h2>
+      <div class="closing">
+        <a class="back-link" href="/en/#games"><span aria-hidden="true">←</span> All games</a>
         <div class="actions"><a class="store-button" href="https://play.google.com/store/apps/details?id=com.KangJung.game_1010" target="_blank" rel="noopener noreferrer">Google Play <span aria-hidden="true">↗</span></a><a class="store-button" href="https://m.onestore.co.kr/ko-kr/apps/appsDetail.omp?prodId=0000780009" target="_blank" rel="noopener noreferrer">원스토어 <span aria-hidden="true">↗</span></a><a class="store-button" href="https://store.Whale.naver.com/detail/mfcecojaaoogjnjbnkodlgecefbminic" target="_blank" rel="noopener noreferrer">Whale Store <span aria-hidden="true">↗</span></a><a class="store-button" href="https://kangjung.itch.io/1010" target="_blank" rel="noopener noreferrer">itch.io <span aria-hidden="true">↗</span></a></div>
-        <a class="back-link" href="/en/#games">KangJung home <span aria-hidden="true">↗</span></a>
-      </section>
+      </div>
     </div>
   </main>
   <footer class="site-footer"><div class="wrap footer-inner"><span>© KangJung</span><nav><a href="/privacy">Privacy policy</a><a href="mailto:aaggf1112@gmail.com">Contact</a></nav></div></footer>

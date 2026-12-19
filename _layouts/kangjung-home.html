@@ -1,0 +1,124 @@
+---
+---
+{%- include multi_lng/get-lng-by-url.liquid -%}
+{%- assign lng = get_lng -%}
+{%- assign lang_path = '' -%}
+{%- if lng == 'en' -%}{%- assign lang_path = '/en' -%}{%- endif -%}
+<!doctype html>
+<html lang="{{ lng }}">
+<head>
+{% include default/header/header.html %}
+<link rel="canonical" href="{{ page.url | absolute_url }}">
+<link rel="preload" href="/assets/home/font.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/home/home.css">
+<script>
+try {
+  if((localStorage.getItem('color-scheme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light')) === 'dark'){
+    document.documentElement.dataset.theme='dark'
+  }
+} catch {}
+</script>
+<script src="/assets/home/home.js" defer></script>
+</head>
+<body id="top">
+<a class="skip" href="#work" data-en="Skip to creations">만든 것들로 건너뛰기</a>
+<svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="moon" viewBox="0 0 24 24"><path d="M20.95 13.08A9.1 9.1 0 0 1 10.92 3.05 9.1 9.1 0 1 0 20.95 13.08Z"/></symbol>
+  <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42m0-14.14-1.42 1.42m-11.3 11.3-1.42 1.42"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><rect x="2.6" y="4.6" width="18.8" height="14.8" rx="3"/><path d="m3.8 6.5 7 5.4a2 2 0 0 0 2.4 0l7-5.4"/></symbol>
+  <symbol id="x" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+  <symbol id="plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="burger" viewBox="0 0 24 24"><path d="M3 5.5h18M3 12h18M3 18.5h18"/></symbol>
+</svg>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#top">KangJung</a>
+    <nav id="nav" aria-label="메뉴">
+      <a href="#work" data-en="Creations">만든 것들</a>
+      <a href="#emoticons" data-en="Emoticons">이모티콘</a>
+      <details class="blogs">
+        <summary data-en="Blog">블로그</summary>
+        <div>
+          <a href="https://blog.naver.com/chicken_kangjung" target="_blank" rel="noopener"><b aria-hidden="true">N</b><span data-en="Naver Blog">네이버 블로그</span></a>
+          <a href="{{ lang_path }}/tabs/blog/" target="_blank" rel="noopener"><b aria-hidden="true">&lt;/&gt;</b><span data-en="Dev notes">개발 기록</span></a>
+        </div>
+      </details>
+      <button data-open="about" data-en="About">소개</button>
+    </nav>
+    <div class="utils">
+      <button id="lang" aria-label="English">EN</button>
+      <button id="theme" aria-label="어두운 화면으로 전환"><svg class="icon"><use href="#moon"/></svg></button>
+      <button id="menu" aria-label="메뉴" aria-expanded="false" aria-controls="nav"><svg class="icon"><use href="#burger"/></svg></button>
+    </div>
+  </div>
+</header>
+<main>
+  <section class="hero" aria-labelledby="intro">
+    <!-- The artist's background and original WebP share one crop. -->
+    <div class="studio" aria-hidden="true">
+      <img class="landscape" src="/assets/home/artist-studio.webp" width="2048" height="682" fetchpriority="high" alt="">
+      <picture class="typist">
+        <source media="(prefers-reduced-motion: reduce)" srcset="/assets/home/typing.png">
+        <img src="/assets/home/typing.webp" width="360" height="360" alt="">
+      </picture>
+    </div>
+    <div class="wrap hero-inner">
+      <h1 id="intro"><span data-en="Hi there,">안녕하세요,</span><br><span data-en="I’m KangJung.">강정입니다.</span><svg class="sparks" aria-hidden="true" viewBox="0 0 51 49"><path d="M17 6c1.5 11 4 14 14 16-10 1.6-12.5 5-14 16-1.5-11-4-14.4-14-16 10-2 12.5-5 14-16Z" fill="#FFCE33"/><path d="M38 26c1 6 2.8 8 8.5 9-5.7 1-7.5 3-8.5 9-1-6-2.8-8-8.5-9 5.7-1 7.5-3 8.5-9Z" fill="#FFDD45"/></svg></h1>
+      <p data-en="I make games and pixel art as a hobby.">취미로 게임을 만들고 픽셀을 찍습니다.</p>
+      <div class="social">
+        <a href="https://github.com/kangjung" target="_blank" rel="noopener"><span class="mark github"></span>GitHub</a>
+        <a href="https://kangjung.itch.io/" target="_blank" rel="noopener"><span class="mark itch"></span>itch.io</a>
+        <button data-open="contact"><svg class="icon" aria-hidden="true"><use href="#mail"/></svg><span data-en="Email">이메일</span></button>
+      </div>
+    </div>
+  </section>
+  <section id="work" class="wrap shelf" aria-labelledby="heading">
+    <div class="work-head">
+      <h2 id="heading" data-en="What I make">만든 것들</h2>
+      <div class="filters" role="group" aria-label="종류 선택">
+        <button data-type="all" aria-pressed="true" data-en="All">전체</button>
+        <button data-type="app" aria-pressed="false" data-en="Apps">앱</button>
+        <button data-type="game" aria-pressed="false" data-en="Games">게임</button>
+        <button data-type="sticker" aria-pressed="false" data-en="Emoticons">이모티콘</button>
+        <button data-type="tool" aria-pressed="false" data-en="Tools">도구</button>
+      </div>
+    </div>
+    <span class="sr" role="status" id="count"></span>
+    <div class="grid"></div>
+    <button id="more" hidden><svg class="icon" aria-hidden="true"><use href="#plus"/></svg><span data-en="Show more">더 보기</span></button>
+    <noscript><a href="https://play.google.com/store/apps/dev?id=6993496933835765763">Google Play</a> · <a href="https://kangjung.itch.io/">itch.io</a> · <a href="https://ogqmarket.naver.com/creators/KangJung">OGQ</a></noscript>
+  </section>
+</main>
+<footer>
+  <div class="wrap lower">
+    <a href="#top" class="sign">© KangJung</a>
+    <div class="elsewhere">
+      <a href="https://play.google.com/store/apps/dev?id=6993496933835765763" target="_blank" rel="noopener">Google Play</a>
+      <a href="https://ogqmarket.naver.com/creators/KangJung" target="_blank" rel="noopener" data-en="OGQ Market">OGQ 마켓</a>
+      <a href="https://blog.naver.com/chicken_kangjung" target="_blank" rel="noopener" data-en="Naver Blog">네이버 블로그</a>
+      <a href="{{ lang_path }}/tabs/blog/" target="_blank" rel="noopener" data-en="Dev notes">개발 기록</a>
+    </div>
+  </div>
+</footer>
+<dialog id="about" aria-labelledby="about-title">
+  <form method="dialog"><button aria-label="닫기"><svg class="icon"><use href="#x"/></svg></button></form>
+  <img src="/assets/home/kiwi/3.png" width="120" height="104" alt="">
+  <h2 id="about-title" data-en="I’m KangJung, a web developer.">웹 개발자 강정입니다.</h2>
+  <p data-en="I make apps and games and draw emoticons in my spare time.">취미로 앱과 게임을 만들고 이모티콘을 그립니다.</p>
+  <a class="solid" href="{{ lang_path }}/tabs/about" target="_blank" rel="noopener" data-en="More about me">소개 페이지</a>
+</dialog>
+<dialog id="contact" aria-labelledby="contact-title">
+  <form method="dialog"><button aria-label="닫기"><svg class="icon"><use href="#x"/></svg></button></form>
+  <h2 id="contact-title" data-en="Email">이메일</h2>
+  <p id="address">aaggf1112@gmail.com</p>
+  <div class="actions">
+    <button id="copy" aria-live="polite" data-en="Copy address">주소 복사</button>
+    <a class="solid" href="mailto:aaggf1112@gmail.com" data-en="Write email">메일 쓰기</a>
+  </div>
+</dialog>
+{% comment %}The owner manages the ordered list in a single offline editor. Embed only its JSON, never the editor UI.{% endcomment %}
+{% capture works_file %}{% include works.html %}{% endcapture %}
+{% assign data_start = '<script id="works-data" type="application/json">' %}
+<script id="works-data" type="application/json">{{ works_file | split: data_start | last | split: '</script>' | first | strip }}</script>
+</body>
+</html>

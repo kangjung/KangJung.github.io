@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#eef6f5">
+  <meta name="theme-color" content="#ffffff">
   <title>My Travel Pins | KangJung</title>
   <meta name="description" content="Track countries and trips on your personal world map.">
   <link rel="canonical" href="https://kangjung.github.io/apps/my-travel-pins/en/">
@@ -16,23 +16,31 @@
   <meta property="og:url" content="https://kangjung.github.io/apps/my-travel-pins/en/">
   <meta property="og:image" content="https://kangjung.github.io/game/img/my-travel-pins/cover-en.png">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="/assets/landing.css">
+  <link rel="preload" href="/assets/home/font.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/home/detail-shell.css">
+  <link rel="stylesheet" href="/assets/home/product.css">
+  <script>
+    try {
+      const theme = localStorage.getItem('color-scheme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light')
+      document.documentElement.dataset.theme = theme
+    } catch {}
+  </script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "My Travel Pins", "description": "Track countries and trips on your personal world map.", "url": "https://kangjung.github.io/apps/my-travel-pins/en/", "image": "https://kangjung.github.io/game/img/my-travel-pins/cover-en.png", "inLanguage": "en", "author": {"@type": "Person", "name": "KangJung", "url": "https://kangjung.github.io/"}, "operatingSystem": "Android", "sameAs": ["https://play.google.com/store/apps/details?id=com.KangJung.mytravelpins"]}</script>
 </head>
-<body class="product-app design-atlas" style="--accent:#176b87;--paper:#eef6f5;--ink:#203f49">
+<body class="product-app" style="--accent:#176b87;--tint:#eef6f5">
   <a class="skip" href="#main">Skip to content</a>
-  <header class="site-header"><div class="wrap header-inner">
-    <a class="brand product-brand" href="./"><img class="app-icon" src="/game/img/my-travel-pins/icon.png" alt="" width="84" height="84"><span>My Travel Pins</span></a>
+  <header class="kj-head"><div class="kj-wrap">
+    <a class="kj-brand" href="/en/">KangJung</a>
     <nav aria-label="Page navigation">
-      <a href="/en/#apps">Apps</a>
-      <a href="../" lang="ko" hreflang="ko">한국어</a>
+      <a class="kj-back" href="/en/#apps">All apps</a>
+      <a class="kj-lang" href="../" lang="ko" hreflang="ko" aria-label="한국어">KO</a>
     </nav>
   </div></header>
   <main id="main">
     <section class="hero wrap">
       <div class="hero-copy">
-        <p class="eyebrow">My Travel Pins <span>·</span> ANDROID</p>
-        <h1>Every place visited.<br>A map of your own.</h1>
+        <div class="identity"><img class="app-icon" src="/game/img/my-travel-pins/icon.png" alt="" width="84" height="84"><span>Apps</span></div>
+        <h1>My Travel Pins</h1>
         <p class="lead">Track countries and trips on your personal world map.</p>
         <div class="actions"><a class="store-button" href="https://play.google.com/store/apps/details?id=com.KangJung.mytravelpins" target="_blank" rel="noopener noreferrer">Google Play <span aria-hidden="true">↗</span></a></div>
       </div>
@@ -44,10 +52,10 @@
       
       <section class="section"><h2>Screenshots</h2><div class="gallery"><a href="/game/img/shots/my-travel-pins/01_ko_store_mockup.png" target="_blank" rel="noopener"><img src="/game/img/shots/my-travel-pins/01_ko_store_mockup.png" alt="My Travel Pins screenshot 1" loading="lazy"></a><a href="/game/img/shots/my-travel-pins/02_ko_store_mockup.png" target="_blank" rel="noopener"><img src="/game/img/shots/my-travel-pins/02_ko_store_mockup.png" alt="My Travel Pins screenshot 2" loading="lazy"></a><a href="/game/img/shots/my-travel-pins/03_ko_store_mockup.png" target="_blank" rel="noopener"><img src="/game/img/shots/my-travel-pins/03_ko_store_mockup.png" alt="My Travel Pins screenshot 3" loading="lazy"></a><a href="/game/img/shots/my-travel-pins/04_ko_store_mockup.png" target="_blank" rel="noopener"><img src="/game/img/shots/my-travel-pins/04_ko_store_mockup.png" alt="My Travel Pins screenshot 4" loading="lazy"></a><a href="/game/img/shots/my-travel-pins/05_ko_store_mockup.png" target="_blank" rel="noopener"><img src="/game/img/shots/my-travel-pins/05_ko_store_mockup.png" alt="My Travel Pins screenshot 5" loading="lazy"></a><a href="/game/img/shots/my-travel-pins/06_ko_store_mockup.png" target="_blank" rel="noopener"><img src="/game/img/shots/my-travel-pins/06_ko_store_mockup.png" alt="My Travel Pins screenshot 6" loading="lazy"></a><a href="/game/img/shots/my-travel-pins/07_ko_store_mockup.png" target="_blank" rel="noopener"><img src="/game/img/shots/my-travel-pins/07_ko_store_mockup.png" alt="My Travel Pins screenshot 7" loading="lazy"></a></div></section>
       
-      <section class="closing"><p class="eyebrow">My Travel Pins</p><h2>Make it yours.</h2>
+      <div class="closing">
+        <a class="back-link" href="/en/#apps"><span aria-hidden="true">←</span> All apps</a>
         <div class="actions"><a class="store-button" href="https://play.google.com/store/apps/details?id=com.KangJung.mytravelpins" target="_blank" rel="noopener noreferrer">Google Play <span aria-hidden="true">↗</span></a></div>
-        <a class="back-link" href="/en/#apps">KangJung home <span aria-hidden="true">↗</span></a>
-      </section>
+      </div>
     </div>
   </main>
   <footer class="site-footer"><div class="wrap footer-inner"><span>© KangJung</span><nav><a href="/privacy">Privacy policy</a><a href="mailto:aaggf1112@gmail.com">Contact</a></nav></div></footer>

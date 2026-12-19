@@ -33,20 +33,29 @@
   <meta name="twitter:image:alt" content="PicKip app icon with two overlapping photo cards">
   <link rel="stylesheet" href="../style.css">
   <link rel="stylesheet" href="../enhancements.css">
+  <link rel="preload" href="/assets/home/font.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/home/detail-shell.css">
+  <link rel="stylesheet" href="/assets/home/custom-detail.css">
   <script src="../script.js" defer></script>
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":["MobileApplication","SoftwareApplication"],"@id":"https://kangjung.github.io/apps/pickip/en/#app","name":"PicKip","alternateName":"PicKip Photo Cleanup","operatingSystem":"Android","applicationCategory":"UtilitiesApplication","softwareVersion":"0.2.0","description":"PicKip is an Android photo organizer for one-by-one cleanup, similar-photo comparison by date, exact filename matching, and final review before deletion.","url":"https://kangjung.github.io/apps/pickip/en/","installUrl":"https://play.google.com/store/apps/details?id=com.KangJung.pickip&hl=en","downloadUrl":"https://play.google.com/store/apps/details?id=com.KangJung.pickip&hl=en","image":"https://kangjung.github.io/apps/pickip/assets/icon.png","screenshot":["https://kangjung.github.io/apps/pickip/assets/swipe.webp","https://kangjung.github.io/apps/pickip/assets/compare.webp"],"inLanguage":["ko","en","ja"],"featureList":["Review 20, 50 or 100 photos at a time","Compare similar photos within a custom date range","Find photos with exact matching filenames","Mark and undo an entire group","Final review before deletion","On-device photo processing without uploads"],"isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"KRW","availability":"https://schema.org/InStock","url":"https://play.google.com/store/apps/details?id=com.KangJung.pickip&hl=en"},"author":{"@type":"Person","name":"KangJung","url":"https://kangjung.github.io/"},"publisher":{"@type":"Person","name":"KangJung","url":"https://kangjung.github.io/"}},{"@type":"WebPage","@id":"https://kangjung.github.io/apps/pickip/en/#webpage","url":"https://kangjung.github.io/apps/pickip/en/","name":"PicKip - Android Photo Organizer | Similar & Same-Name Photos","description":"PicKip is an Android photo organizer for one-by-one cleanup, similar-photo comparison by date, exact filename matching, and final review before deletion.","inLanguage":"en","dateModified":"2026-09-30","isPartOf":{"@type":"WebSite","@id":"https://kangjung.github.io/#website","name":"KangJung","url":"https://kangjung.github.io/"},"about":{"@id":"https://kangjung.github.io/apps/pickip/en/#app"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://kangjung.github.io/apps/pickip/assets/icon.png","width":512,"height":512}},{"@type":"BreadcrumbList","@id":"https://kangjung.github.io/apps/pickip/en/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"KangJung","item":"https://kangjung.github.io/"},{"@type":"ListItem","position":2,"name":"PicKip","item":"https://kangjung.github.io/apps/pickip/en/"}]},{"@type":"FAQPage","@id":"https://kangjung.github.io/apps/pickip/en/#faq","mainEntity":[{"@type":"Question","name":"Does swiping left delete a photo immediately?","acceptedAnswer":{"@type":"Answer","text":"No. It only marks the photo as a deletion candidate. Nothing is removed until you confirm it on the final review screen."}},{"@type":"Question","name":"What is the difference between Similar photos and Same-name photos?","acceptedAnswer":{"@type":"Answer","text":"Similar photos compares the visual patterns of photos taken close together. Same-name photos groups exact filename matches across dates and folders."}},{"@type":"Question","name":"Does the same filename mean the files are identical?","acceptedAnswer":{"@type":"Answer","text":"No. Two different photos can share a filename. Review the thumbnails, folders, dimensions, capture times and file sizes before choosing what to keep."}},{"@type":"Question","name":"Can I mark an entire similar-photo group?","acceptedAnswer":{"@type":"Answer","text":"Yes. You can send the whole group to deletion candidates, undo that choice, and review everything again before any deletion."}},{"@type":"Question","name":"Why does PicKip need photo access?","acceptedAnswer":{"@type":"Answer","text":"It reads photo lists, capture times, filenames and thumbnails to show and compare photos. With selected-photo access, only the photos you allow are available."}},{"@type":"Question","name":"Is PicKip available on iPhone?","acceptedAnswer":{"@type":"Answer","text":"PicKip is currently Android-only and supports Korean, English and Japanese."}}]}]}</script>
 </head>
-<body>
+<body class="kj-project pickip">
 <a href="#main" class="skip">Skip to content</a>
-<header class="header"><div class="nav frame">
-  <a class="brand" href="../index.html" aria-label="PicKip"><img src="../assets/mark.svg" width="42" height="44" alt=""><span>PicKip</span></a>
-  <nav class="nav-center" aria-label="Page navigation"><a href="#how">How it works</a><a href="#discover">Find photos</a><a href="#questions">Questions</a></nav>
-  <nav class="locales" aria-label="Choose language"><a href="../index.html" lang="ko" hreflang="ko" aria-label="한국어">KO</a><a href="../en/index.html" lang="en" hreflang="en" aria-label="English" aria-current="page">EN</a><a href="../ja/index.html" lang="ja" hreflang="ja" aria-label="日本語">JA</a></nav>
-</div></header>
+<header class="kj-head">
+    <div class="kj-wrap">
+      <a class="kj-brand" href="/en/">KangJung</a>
+      <nav aria-label="Page navigation">
+        <a class="kj-back" href="/en/#apps">All apps</a>
+        <span class="kj-links"><a href="#how">How it works</a><a href="#discover">Find photos</a><a href="#questions">Questions</a></span>
+        <a class="kj-lang" href="../" lang="ko" hreflang="ko" aria-label="한국어">KO</a>
+        <a class="kj-lang" href="../ja/" lang="ja" hreflang="ja" aria-label="日本語">JA</a>
+      </nav>
+    </div>
+  </header>
 <main id="main">
 <section class="hero frame" aria-labelledby="hero-title">
   <div class="hero-copy">
-    <div class="eyebrow">ANDROID · PHOTO CLEANUP</div>
+    <div class="project-name"><img src="../assets/mark.svg" width="42" height="44" alt=""><span>PicKip<small>Photo cleanup for Android</small></span></div>
     <h1 id="hero-title">One photo.<br><em>Your choice.</em></h1>
     <p>Swipe left to mark for deletion and right to keep. Compare similar shots and exact filename matches before deciding what stays.</p>
     <div class="cta-row"><a class="button" href="https://play.google.com/store/apps/details?id=com.KangJung.pickip&amp;hl=en" target="_blank" rel="noopener noreferrer external">Get it on Google Play<span aria-hidden="true">↗</span></a><a class="text-link" href="#how">See how it works<span aria-hidden="true">↓</span></a></div>
@@ -124,7 +133,7 @@
   <div class="download-action"><a class="button" href="https://play.google.com/store/apps/details?id=com.KangJung.pickip&amp;hl=en" target="_blank" rel="noopener noreferrer external">Get it on Google Play<span aria-hidden="true">↗</span></a><p class="release-note">Available now on Google Play · Android only · v0.2.0</p></div>
 </section>
 </main>
-<footer class="footer frame"><p>PicKip · An app by KangJung</p><nav aria-label="Page navigation"><a href="https://kangjung.github.io/" class="back">← Back to KangJung</a><a href="../privacy/en/">Privacy Policy</a><a href="mailto:aaggf1112@gmail.com">Contact</a></nav></footer>
+<footer class="footer frame"><p>PicKip · An app by KangJung</p><nav aria-label="Page navigation"><a href="/en/" class="back">← Back to KangJung</a><a href="../privacy/en/">Privacy Policy</a><a href="mailto:aaggf1112@gmail.com">Contact</a></nav></footer>
 <dialog class="screen-dialog" aria-labelledby="dialog-title"><div class="dialog-top"><p id="dialog-title">One-by-one photo review</p><button class="dialog-close" type="button" aria-label="Close enlarged screenshot">×</button></div><img alt="" width="420" height="818"><p class="small-note">These are actual supplied app captures. Screens may vary by app version.</p></dialog>
 </body>
 </html>

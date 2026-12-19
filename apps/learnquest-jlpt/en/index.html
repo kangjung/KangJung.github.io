@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#171d29">
+  <meta name="theme-color" content="#ffffff">
   <title>Yokai Japanese: JLPT Quest | KangJung</title>
   <meta name="description" content="A JLPT Japanese study app built around quiz battles and review.">
   <link rel="canonical" href="https://kangjung.github.io/apps/learnquest-jlpt/en/">
@@ -16,23 +16,31 @@
   <meta property="og:url" content="https://kangjung.github.io/apps/learnquest-jlpt/en/">
   <meta property="og:image" content="https://kangjung.github.io/game/img/learnquest-jlpt/cover.png">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="/assets/landing.css">
+  <link rel="preload" href="/assets/home/font.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/home/detail-shell.css">
+  <link rel="stylesheet" href="/assets/home/product.css">
+  <script>
+    try {
+      const theme = localStorage.getItem('color-scheme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light')
+      document.documentElement.dataset.theme = theme
+    } catch {}
+  </script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "Yokai Japanese: JLPT Quest", "description": "A JLPT Japanese study app built around quiz battles and review.", "url": "https://kangjung.github.io/apps/learnquest-jlpt/en/", "image": "https://kangjung.github.io/game/img/learnquest-jlpt/cover.png", "inLanguage": "en", "author": {"@type": "Person", "name": "KangJung", "url": "https://kangjung.github.io/"}, "operatingSystem": "Android", "sameAs": ["https://play.google.com/store/apps/details?id=com.KangJung.learnquestjlpt", "https://m.onestore.co.kr/v2/ko-kr/app/0001007174"]}</script>
 </head>
-<body class="product-app design-quest" style="--accent:#e8b950;--paper:#171d29;--ink:#f4ebd8">
+<body class="product-app" style="--accent:#e8b950;--tint:#171d29">
   <a class="skip" href="#main">Skip to content</a>
-  <header class="site-header"><div class="wrap header-inner">
-    <a class="brand product-brand" href="./"><img class="app-icon" src="/game/img/learnquest-jlpt/icon.png" alt="" width="84" height="84"><span>Yokai Japanese: JLPT Quest</span></a>
+  <header class="kj-head"><div class="kj-wrap">
+    <a class="kj-brand" href="/en/">KangJung</a>
     <nav aria-label="Page navigation">
-      <a href="/en/#apps">Apps</a>
-      <a href="../" lang="ko" hreflang="ko">한국어</a>
+      <a class="kj-back" href="/en/#apps">All apps</a>
+      <a class="kj-lang" href="../" lang="ko" hreflang="ko" aria-label="한국어">KO</a>
     </nav>
   </div></header>
   <main id="main">
     <section class="hero wrap">
       <div class="hero-copy">
-        <p class="eyebrow">Yokai Japanese: JLPT Quest <span>·</span> ANDROID</p>
-        <h1>Your next Japanese<br>quest starts here.</h1>
+        <div class="identity"><img class="app-icon" src="/game/img/learnquest-jlpt/icon.png" alt="" width="84" height="84"><span>Apps</span></div>
+        <h1>Yokai Japanese: JLPT Quest</h1>
         <p class="lead">A JLPT Japanese study app built around quiz battles and review.</p>
         <div class="actions"><a class="store-button" href="https://play.google.com/store/apps/details?id=com.KangJung.learnquestjlpt" target="_blank" rel="noopener noreferrer">Google Play <span aria-hidden="true">↗</span></a><a class="store-button" href="https://m.onestore.co.kr/v2/ko-kr/app/0001007174" target="_blank" rel="noopener noreferrer">원스토어 <span aria-hidden="true">↗</span></a></div>
       </div>
@@ -44,10 +52,10 @@
       
       <section class="section"><h2>Screenshots</h2><div class="gallery"><a href="/game/img/shots/learnquest-jlpt/01-battle.png" target="_blank" rel="noopener"><img src="/game/img/shots/learnquest-jlpt/01-battle.png" alt="Yokai Japanese: JLPT Quest screenshot 1" loading="lazy"></a><a href="/game/img/shots/learnquest-jlpt/02-home.png" target="_blank" rel="noopener"><img src="/game/img/shots/learnquest-jlpt/02-home.png" alt="Yokai Japanese: JLPT Quest screenshot 2" loading="lazy"></a><a href="/game/img/shots/learnquest-jlpt/03-study.png" target="_blank" rel="noopener"><img src="/game/img/shots/learnquest-jlpt/03-study.png" alt="Yokai Japanese: JLPT Quest screenshot 3" loading="lazy"></a><a href="/game/img/shots/learnquest-jlpt/04-feedback.png" target="_blank" rel="noopener"><img src="/game/img/shots/learnquest-jlpt/04-feedback.png" alt="Yokai Japanese: JLPT Quest screenshot 4" loading="lazy"></a><a href="/game/img/shots/learnquest-jlpt/05-archive.png" target="_blank" rel="noopener"><img src="/game/img/shots/learnquest-jlpt/05-archive.png" alt="Yokai Japanese: JLPT Quest screenshot 5" loading="lazy"></a></div></section>
       
-      <section class="closing"><p class="eyebrow">Yokai Japanese: JLPT Quest</p><h2>Make it yours.</h2>
+      <div class="closing">
+        <a class="back-link" href="/en/#apps"><span aria-hidden="true">←</span> All apps</a>
         <div class="actions"><a class="store-button" href="https://play.google.com/store/apps/details?id=com.KangJung.learnquestjlpt" target="_blank" rel="noopener noreferrer">Google Play <span aria-hidden="true">↗</span></a><a class="store-button" href="https://m.onestore.co.kr/v2/ko-kr/app/0001007174" target="_blank" rel="noopener noreferrer">원스토어 <span aria-hidden="true">↗</span></a></div>
-        <a class="back-link" href="/en/#apps">KangJung home <span aria-hidden="true">↗</span></a>
-      </section>
+      </div>
     </div>
   </main>
   <footer class="site-footer"><div class="wrap footer-inner"><span>© KangJung</span><nav><a href="/privacy">Privacy policy</a><a href="mailto:aaggf1112@gmail.com">Contact</a></nav></div></footer>
