@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
+<meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#ffffff">
   <title>Fruit Sandwich Packing | KangJung</title>
@@ -16,48 +16,104 @@
   <meta property="og:url" content="https://kangjung.github.io/games/fruit-sandwich/en/">
   <meta property="og:image" content="https://kangjung.github.io/game/img/sandwich/sandwich_select.png">
   <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoGame", "name": "Fruit Sandwich Packing", "description": "You will see the sandwiches that will fit in the box. Choose the sandwiches in order.", "url": "https://kangjung.github.io/games/fruit-sandwich/en/", "image": "https://kangjung.github.io/game/img/sandwich/sandwich_select.png", "inLanguage": "en", "author": {"@type": "Person", "name": "KangJung", "url": "https://kangjung.github.io/"}, "sameAs": ["https://store.whale.naver.com/detail/obpoefmngcjadcnekmjhmeaaemghghlo", "https://kangjung.itch.io/fruit-sandwich-packing"]}</script>
   <link rel="preload" href="/assets/home/font.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/home/detail-shell.css">
-  <link rel="stylesheet" href="/assets/home/product.css">
+  <link rel="stylesheet" href="/assets/home/home.css">
+  <link rel="stylesheet" href="/assets/home/work.css">
   <script>
     try {
-      const theme = localStorage.getItem('color-scheme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light')
-      document.documentElement.dataset.theme = theme
+      document.documentElement.dataset.theme = localStorage.getItem('color-scheme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light')
     } catch {}
   </script>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoGame", "name": "Fruit Sandwich Packing", "description": "You will see the sandwiches that will fit in the box. Choose the sandwiches in order.", "url": "https://kangjung.github.io/games/fruit-sandwich/en/", "image": "https://kangjung.github.io/game/img/sandwich/sandwich_select.png", "inLanguage": "en", "author": {"@type": "Person", "name": "KangJung", "url": "https://kangjung.github.io/"}, "sameAs": ["https://store.whale.naver.com/detail/obpoefmngcjadcnekmjhmeaaemghghlo", "https://kangjung.itch.io/fruit-sandwich-packing"]}</script>
+  <script src="/assets/home/showcase.js" defer></script>
+  <script src="/assets/home/work.js" defer></script>
 </head>
-<body class="product-game" style="--accent:#a44733;--tint:#fff6e5">
-  <a class="skip" href="#main">Skip to content</a>
-  <header class="kj-head"><div class="kj-wrap">
-    <a class="kj-brand" href="/en/">KangJung</a>
-    <nav aria-label="Page navigation">
-      <a class="kj-back" href="/en/#games">All games</a>
-      <a class="kj-lang" href="../" lang="ko" hreflang="ko" aria-label="한국어">KO</a>
+<body data-work="fruit-sandwich">
+<a class="skip" href="#main">Skip to content</a>
+<svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="moon" viewBox="0 0 24 24"><path d="M20.95 13.08A9.1 9.1 0 0 1 10.92 3.05 9.1 9.1 0 1 0 20.95 13.08Z"/></symbol>
+  <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42m0-14.14-1.42 1.42m-11.3 11.3-1.42 1.42"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><rect x="2.6" y="4.6" width="18.8" height="14.8" rx="3"/><path d="m3.8 6.5 7 5.4a2 2 0 0 0 2.4 0l7-5.4"/></symbol>
+  <symbol id="x" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+  <symbol id="plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="burger" viewBox="0 0 24 24"><path d="M3 5.5h18M3 12h18M3 18.5h18"/></symbol>
+</svg>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="/en/">KangJung</a>
+    <nav id="nav" aria-label="Menu">
+      <a href="/en/#work">Creations</a>
+      <a href="/en/#emoticons">Emoticons</a>
+      <details class="blogs">
+        <summary>Blog</summary>
+        <div>
+          <a href="https://blog.naver.com/chicken_kangjung" target="_blank" rel="noopener"><b aria-hidden="true">N</b><span>Naver Blog</span></a>
+          <a href="/en/tabs/blog/" target="_blank" rel="noopener"><b aria-hidden="true">&lt;/&gt;</b><span>Dev notes</span></a>
+        </div>
+      </details>
+      <button data-open="about">About</button>
     </nav>
-  </div></header>
-  <main id="main">
-    <section class="hero wrap">
-      <div class="hero-copy">
-        <div class="identity"><img class="app-icon" src="/game/img/sandwich/icon.png" alt="" width="84" height="84"><span>Games</span></div>
-        <h1>Fruit Sandwich Packing</h1>
-        <p class="lead">You will see the sandwiches that will fit in the box. Choose the sandwiches in order.</p>
-        <div class="actions"><a class="store-button" href="https://store.whale.naver.com/detail/obpoefmngcjadcnekmjhmeaaemghghlo" target="_blank" rel="noopener noreferrer">Whale Store <span aria-hidden="true">↗</span></a><a class="store-button" href="https://kangjung.itch.io/fruit-sandwich-packing" target="_blank" rel="noopener noreferrer">itch.io <span aria-hidden="true">↗</span></a></div>
-      </div>
-      <div class="hero-media"><img src="/game/img/sandwich/sandwich_select.png" alt="Fruit Sandwich Packing" loading="eager"></div>
-    </section>
-    <section class="highlights wrap" aria-label="Highlights"><div><span class="highlight-number">01</span><p>Check the order</p></div><div><span class="highlight-number">02</span><p>Choose your sandwiches</p></div><div><span class="highlight-number">03</span><p>Play in your browser</p></div></section>
-    <div class="content wrap">
-      <section class="section intro"><h2>About</h2><p>You will see the sandwiches that will fit in the box. Choose the sandwiches in order.</p></section>
-      
-      
-      <section class="section"><h2>Gameplay video</h2><div class="video"><iframe src="https://www.youtube-nocookie.com/embed/Qw0TeBIpCmE" title="Fruit Sandwich Packing" loading="lazy" allowfullscreen></iframe></div></section>
-      <div class="closing">
-        <a class="back-link" href="/en/#games"><span aria-hidden="true">←</span> All games</a>
-        <div class="actions"><a class="store-button" href="https://store.whale.naver.com/detail/obpoefmngcjadcnekmjhmeaaemghghlo" target="_blank" rel="noopener noreferrer">Whale Store <span aria-hidden="true">↗</span></a><a class="store-button" href="https://kangjung.itch.io/fruit-sandwich-packing" target="_blank" rel="noopener noreferrer">itch.io <span aria-hidden="true">↗</span></a></div>
-      </div>
+    <div class="utils">
+      <a class="language" href="/games/fruit-sandwich/" lang="ko" hreflang="ko" aria-label="한국어">KO</a>
+      <button id="theme" aria-label="Switch to dark mode"><svg class="icon"><use href="#moon"/></svg></button>
+      <button id="menu" aria-label="Menu" aria-expanded="false" aria-controls="nav"><svg class="icon"><use href="#burger"/></svg></button>
     </div>
-  </main>
-  <footer class="site-footer"><div class="wrap footer-inner"><span>© KangJung</span><nav><a href="mailto:aaggf1112@gmail.com">Contact</a></nav></div></footer>
+  </div>
+</header>
+<main id="main">
+  <div class="spotlight" data-slug="fruit-sandwich" style="--tone:#ffe5e6">
+    <div class="wrap composition">
+      <div class="copy">
+        <div class="crumb">
+          <a href="/en/#work"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.4"/><rect x="14" y="3" width="7" height="7" rx="1.4"/><rect x="3" y="14" width="7" height="7" rx="1.4"/><rect x="14" y="14" width="7" height="7" rx="1.4"/></svg>Creations</a>
+          <span class="sep">/</span><a href="/en/#games">Game</a>
+        </div>
+        <h1 id="title">Fruit Sandwich Packing</h1>
+        <p>Check which fruit sandwiches go in the box. Pack them in the order shown.</p>
+        <div class="places" id="download"><a class="solid" href="https://store.whale.naver.com/detail/obpoefmngcjadcnekmjhmeaaemghghlo" target="_blank" rel="noopener noreferrer">Whale Store</a><a class="extra" href="https://kangjung.itch.io/fruit-sandwich-packing" target="_blank" rel="noopener noreferrer">itch.io</a></div>
+      </div>
+      <div class="art badge" data-item="fruit-sandwich" aria-hidden="true"><img alt="" src="/assets/home/work/fruit-sandwich.webp" fetchpriority="high"></div>
+    </div>
+  </div>
+  
+  <section class="wrap film"><h2>Gameplay video</h2><iframe src="https://www.youtube-nocookie.com/embed/Qw0TeBIpCmE" title="Fruit Sandwich Packing" loading="lazy" allowfullscreen></iframe></section>
+  <section class="wrap related">
+    <div class="block-heading"><h2>More creations</h2><a href="/en/#work">View all</a></div>
+    <div class="grid"></div>
+  </section>
+</main>
+<footer><div class="wrap" id="policies"><a href="mailto:aaggf1112@gmail.com">Contact</a></div>
+  <div class="wrap lower">
+    <a href="/en/" class="sign">© KangJung</a>
+    <div class="elsewhere">
+      <a href="https://play.google.com/store/apps/dev?id=6993496933835765763" target="_blank" rel="noopener">Google Play</a>
+      <a href="https://ogqmarket.naver.com/creators/KangJung" target="_blank" rel="noopener">OGQ Market</a>
+      <a href="https://blog.naver.com/chicken_kangjung" target="_blank" rel="noopener">Naver Blog</a>
+      <a href="/en/tabs/blog/" target="_blank" rel="noopener">Dev notes</a>
+    </div>
+  </div>
+</footer>
+
+<dialog id="about" aria-labelledby="about-title">
+  <form method="dialog"><button aria-label="Close"><svg class="icon"><use href="#x"/></svg></button></form>
+  <img src="/assets/home/kiwi/3.png" width="120" height="104" alt="">
+  <h2 id="about-title">I’m KangJung, a web developer.</h2>
+  <p>I make apps and games and draw emoticons in my spare time.</p>
+  <a class="solid" href="/en/tabs/about" target="_blank" rel="noopener">More about me</a>
+</dialog>
+<dialog id="contact" aria-labelledby="contact-title">
+  <form method="dialog"><button aria-label="Close"><svg class="icon"><use href="#x"/></svg></button></form>
+  <h2 id="contact-title">Email</h2>
+  <p id="address">aaggf1112@gmail.com</p>
+  <div class="actions">
+    <button id="copy" aria-live="polite">Copy address</button>
+    <a class="solid" href="mailto:aaggf1112@gmail.com">Write email</a>
+  </div>
+</dialog>
+<dialog id="viewer" aria-labelledby="view-caption">
+  <form method="dialog"><button aria-label="Close"><svg class="icon"><use href="#x"/></svg></button></form>
+  <div id="picture"></div>
+  <div class="view-tools"><button id="prev">Previous</button><strong id="view-caption" aria-live="polite"></strong><button id="next">Next</button></div>
+</dialog>
 </body>
 </html>

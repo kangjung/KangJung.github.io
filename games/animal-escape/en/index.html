@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
+<meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f7f6ef">
   <meta name="description" content="Slide animals and open a path in Animal Escape. Enjoy 300 stages, Daily Puzzles, a 3-minute Infinite Mode with online rankings, and Animal Meadow.">
@@ -14,67 +14,107 @@
   <meta property="og:image" content="https://kangjung.github.io/games/animal-escape/images/feature-animals.png">
   <title>Animal Escape — Animal Sliding Puzzle | KangJung</title>
   <link rel="icon" href="../images/icon.png" type="image/png">
-  <link rel="stylesheet" href="../landing.css?v=20261028">
-  <link rel="preload" href="/assets/home/font.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/home/detail-shell.css">
-  <link rel="stylesheet" href="/assets/home/custom-detail.css">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoGame","name":"Animal Escape","description":"An animal sliding puzzle with 300 stages, Daily Puzzles, Infinite Mode and online rankings, Animal Meadow, and optional cloud saves.","url":"https://kangjung.github.io/games/animal-escape/en/","image":"https://kangjung.github.io/games/animal-escape/images/feature-animals.png","author":{"@type":"Person","name":"KangJung"},"gamePlatform":"Android","inLanguage":["ko","en","ja"]}</script>
+  <link rel="preload" href="/assets/home/font.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/home/home.css">
+  <link rel="stylesheet" href="/assets/home/work.css">
+  <script>
+    try {
+      document.documentElement.dataset.theme = localStorage.getItem('color-scheme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light')
+    } catch {}
+  </script>
+  <script src="/assets/home/showcase.js" defer></script>
+  <script src="/assets/home/work.js" defer></script>
 </head>
-<body class="kj-project animal-escape">
-  <a class="skip" href="#main">Skip to content</a>
-  <header class="kj-head">
-    <div class="kj-wrap">
-      <a class="kj-brand" href="/en/">KangJung</a>
-      <nav aria-label="Page navigation">
-        <a class="kj-back" href="/en/#games">All games</a>
-        <span class="kj-links"><a href="#play-modes">Play modes</a><a class="screen-link" href="#screenshots">Screenshots</a><a href="../privacy/#english">Privacy</a></span>
-        <a class="kj-lang" href="../" lang="ko">KO</a>
-      </nav>
+<body data-work="animal-escape">
+<a class="skip" href="#main">Skip to content</a>
+<svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="moon" viewBox="0 0 24 24"><path d="M20.95 13.08A9.1 9.1 0 0 1 10.92 3.05 9.1 9.1 0 1 0 20.95 13.08Z"/></symbol>
+  <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42m0-14.14-1.42 1.42m-11.3 11.3-1.42 1.42"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><rect x="2.6" y="4.6" width="18.8" height="14.8" rx="3"/><path d="m3.8 6.5 7 5.4a2 2 0 0 0 2.4 0l7-5.4"/></symbol>
+  <symbol id="x" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+  <symbol id="plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="burger" viewBox="0 0 24 24"><path d="M3 5.5h18M3 12h18M3 18.5h18"/></symbol>
+</svg>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="/en/">KangJung</a>
+    <nav id="nav" aria-label="Menu">
+      <a href="/en/#work">Creations</a>
+      <a href="/en/#emoticons">Emoticons</a>
+      <details class="blogs">
+        <summary>Blog</summary>
+        <div>
+          <a href="https://blog.naver.com/chicken_kangjung" target="_blank" rel="noopener"><b aria-hidden="true">N</b><span>Naver Blog</span></a>
+          <a href="/en/tabs/blog/" target="_blank" rel="noopener"><b aria-hidden="true">&lt;/&gt;</b><span>Dev notes</span></a>
+        </div>
+      </details>
+      <button data-open="about">About</button>
+    </nav>
+    <div class="utils">
+      <a class="language" href="/games/animal-escape/" lang="ko" hreflang="ko" aria-label="한국어">KO</a>
+      <button id="theme" aria-label="Switch to dark mode"><svg class="icon"><use href="#moon"/></svg></button>
+      <button id="menu" aria-label="Menu" aria-expanded="false" aria-controls="nav"><svg class="icon"><use href="#burger"/></svg></button>
     </div>
-  </header>
-  <main id="main">
-    <section class="hero wrap" aria-labelledby="title">
-      <div class="hero-copy">
-        <div class="game-name"><img src="../images/icon.png" width="512" height="512" alt=""><p>Animal Escape<small>An animal sliding puzzle</small></p></div>
-        <h1 id="title">Help the panda<br>get out.</h1>
-        <p>The exit is on the right, but the other animals are in the way. Slide them aside so the panda can pass.</p>
-        <div class="actions"><a class="store-button" href="https://play.google.com/store/apps/details?id=com.KangJung.animalescape">Get it on Google Play <span aria-hidden="true">↗</span></a><a class="jump" href="#how-to">How do they move? <span aria-hidden="true">↓</span></a></div>
-        <p class="status">Android · Free · Contains ads</p>
+  </div>
+</header>
+<main id="main">
+  <div class="spotlight" data-slug="animal-escape" style="--tone:#8cbbba">
+    <div class="wrap composition">
+      <div class="copy">
+        <div class="crumb">
+          <a href="/en/#work"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.4"/><rect x="14" y="3" width="7" height="7" rx="1.4"/><rect x="3" y="14" width="7" height="7" rx="1.4"/><rect x="14" y="14" width="7" height="7" rx="1.4"/></svg>Creations</a>
+          <span class="sep">/</span><a href="/en/#games">Game</a>
+        </div>
+        <h1 id="title">Animal Escape</h1>
+        <p>The exit is right there, but the way is blocked. Slide the animals one at a time to clear a path.</p>
+        <div class="places" id="download"><a class="solid" href="https://play.google.com/store/apps/details?id=com.KangJung.animalescape" target="_blank" rel="noopener noreferrer">Google Play</a></div>
       </div>
-      <figure class="puzzle"><div class="board-window"><img src="../images/gameplay-core-en.png" width="1080" height="1920" fetchpriority="high" alt="Stage 26. A panda on the gold tile needs to reach the right exit, with other animals blocking its path"></div><figcaption><span>Stage 26 · Get the panda out</span><a href="../images/gameplay-core-en.png">Full screenshot ↗</a></figcaption></figure>
-    </section>
-    <section class="rules wrap" id="how-to" aria-labelledby="rules-title">
-      <h2 id="rules-title">Slide an animal.<br>Make some space.<br>Get the gold target out.</h2>
-      <div><p>Touch an animal and drag it. Long animals move along their orientation. Small animals can move both across and up or down.</p><p>Push the target to the exit and it leaves on its own. Regular stages have no timer, so take a moment to work out what's blocking the path.</p><p class="tip">Undo a move whenever you need to. In regular stages and Daily Puzzles, a hint can show the next move if you're stuck.</p></div>
-    </section>
-    <section class="modes wrap" id="play-modes" aria-labelledby="modes-title">
-      <div class="section-heading"><h2 id="modes-title">How will you play today?</h2><p>Take your time, or put your puzzle skills against the clock.</p></div>
-      <div class="mode-grid">
-        <article><p class="eyebrow">At your own pace</p><h3>Regular stages</h3><p>Find a path through 300 stages featuring 30 animal species. There's no timer. Solve each puzzle in fewer moves to collect stars and improve your personal best.</p></article>
-        <article><p class="eyebrow">One challenge each day</p><h3>Daily Puzzles</h3><p>Play a date-based puzzle from a separate collection of boards. Solve today's challenge, then aim for a Perfect clear with the fewest moves.</p><p class="unlock">Unlocks after clearing Stage 3.</p></article>
-        <article><p class="eyebrow">How many can you rescue in 3 minutes?</p><h3>Infinite Mode</h3><p>Everyone follows the same puzzle order without hints. Boards keep coming while time remains. Each Perfect adds 3 seconds, up to 45 extra seconds per run.</p><p class="unlock">Unlocks after clearing Stage 20.</p></article>
-      </div>
-      <div class="ranking-note"><h3>See how your rescues rank.</h3><p>Compare your Infinite Mode rescue count on the Google Play Games online leaderboard. The same puzzle order and rules give everyone the same challenge.</p></div>
-    </section>
-    <section class="screens" id="screenshots" aria-labelledby="screens-title"><div class="wrap">
-      <div class="screens-header"><h2 id="screens-title">A look at the game.</h2><p>In-game screenshots</p></div>
-      <div class="screens-layout">
-        <div class="screens-pair"><figure><a href="../images/gameplay-animals-en.png"><img src="../images/gameplay-animals-en.png" width="1080" height="1920" loading="lazy" alt="Stage 82 with a rooster target and several animals of different sizes"></a><figcaption>This time, it's the rooster's turn.</figcaption></figure><figure><a href="../images/stage-clear-en.png"><img src="../images/stage-clear-en.png" width="1080" height="1920" loading="lazy" alt="Stage 82 solved in six moves with three stars"></a><figcaption>Out in six moves.</figcaption></figure></div>
-        <div class="game-notes"><h3>Crocodiles slide sideways.<br>Small animals move both ways.</h3><p>A long crocodile slides sideways. A large animal needs more room. Look at their shapes and decide which one should move first.</p><p>Once you've solved a stage, try again in fewer moves. Your best result stays on record alongside your stars.</p><p class="details">There are 300 stages and 30 animal species. The animals you meet appear in your collection, and earned coins let you change the board's theme.</p></div>
-      </div>
-    </div></section>
-    <section class="beyond wrap" aria-labelledby="beyond-title">
-      <figure class="meadow-shot"><a href="../images/animal-meadow-en.png"><img src="../images/animal-meadow-en.png" width="1080" height="1920" loading="lazy" alt="An in-game view of Animal Meadow, with 30 discovered animal species together on the grass and in the pond"></a><figcaption>Meet the animals you've discovered, all in one place.</figcaption></figure>
-      <div class="beyond-copy"><h2 id="beyond-title">There's more<br>beyond the puzzle.</h2>
-        <div><h3>Animal Meadow</h3><p>Watch your discovered animals wander through a meadow and pond. Pinch to zoom and drag to look around. Tap an animal to open its collection details.</p></div>
-        <div><h3>Your progress, at a glance</h3><p>Check cleared stages, stars, discovered animals, cumulative play records, and your Infinite Mode personal best. Use earned coins to change board themes and exit styles, too.</p></div>
-        <div><h3>Cloud saves, when you want them</h3><p>Connect to Google Play Games to back up and sync your progress. You can still enjoy the puzzles without signing in. Online rankings and cloud saves require an internet connection.</p></div>
-        <p class="languages">Available in English, Korean, and Japanese.</p>
-      </div>
-    </section>
-    <section class="developer wrap" aria-labelledby="developer-title"><h2 id="developer-title">Made by KangJung.</h2><div><p>Animal Escape is available on Google Play. If you have a question or find a problem while playing, get in touch.</p><a href="mailto:aaggf1112@gmail.com?subject=Animal%20Escape">Contact the developer ↗</a></div></section>
-  </main>
-  <footer><div class="wrap footer-inner"><p>© 2026 KangJung · Animal Escape</p><nav aria-label="Footer navigation"><a href="../privacy/#english">Privacy Policy</a><a href="/en/#games">More games</a></nav></div></footer>
+      <div class="art cover" data-item="animal-escape" aria-hidden="true"><img alt="" src="/assets/home/work/animal-escape.webp" fetchpriority="high"></div>
+    </div>
+  </div>
+  <section class="wrap gallery" id="screenshots">
+    <div class="block-heading"><h2>Game screens</h2></div>
+    <div class="tiles shots-animal-escape" style="--cols:4" data-count="4"><a href="../images/gameplay-core-en.png" class="shot" aria-label="Stage 26. A panda on the gold tile needs to reach the right exit, with other animals blocking its path · Enlarge"><img src="../images/gameplay-core-en.png" alt="Stage 26. A panda on the gold tile needs to reach the right exit, with other animals blocking its path" loading="lazy" decoding="async"></a><a href="../images/gameplay-animals-en.png" class="shot" aria-label="Stage 82 with a rooster target and several animals of different sizes · Enlarge"><img src="../images/gameplay-animals-en.png" alt="Stage 82 with a rooster target and several animals of different sizes" loading="lazy" decoding="async"></a><a href="../images/stage-clear-en.png" class="shot" aria-label="Stage 82 solved in six moves with three stars · Enlarge"><img src="../images/stage-clear-en.png" alt="Stage 82 solved in six moves with three stars" loading="lazy" decoding="async"></a><a href="../images/animal-meadow-en.png" class="shot" aria-label="An in-game view of Animal Meadow, with 30 discovered animal species together on the grass and in the pond · Enlarge"><img src="../images/animal-meadow-en.png" alt="An in-game view of Animal Meadow, with 30 discovered animal species together on the grass and in the pond" loading="lazy" decoding="async"></a></div>
+  </section>
+  <section class="wrap notes"><details id="how-to"><summary>How to play</summary><p>Touch an animal and drag it. Long animals move along their orientation. Small animals can move both across and up or down.</p><p>Push the target to the exit and it leaves on its own. Regular stages have no timer, so take a moment to work out what's blocking the path.</p><p>Undo a move whenever you need to. In regular stages and Daily Puzzles, a hint can show the next move if you're stuck.</p></details><details id="play-modes"><summary>Modes and progress</summary><p>Take your time, or put your puzzle skills against the clock.</p><h3>Regular stages</h3><p>Find a path through 300 stages featuring 30 animal species. There's no timer. Solve each puzzle in fewer moves to collect stars and improve your personal best.</p><h3>Daily Puzzles</h3><p>Play a date-based puzzle from a separate collection of boards. Solve today's challenge, then aim for a Perfect clear with the fewest moves.</p><p>Unlocks after clearing Stage 3.</p><h3>Infinite Mode</h3><p>Everyone follows the same puzzle order without hints. Boards keep coming while time remains. Each Perfect adds 3 seconds, up to 45 extra seconds per run.</p><p>Unlocks after clearing Stage 20.</p><h3>See how your rescues rank.</h3><p>Compare your Infinite Mode rescue count on the Google Play Games online leaderboard. The same puzzle order and rules give everyone the same challenge.</p><h3>Animal Meadow</h3><p>Watch your discovered animals wander through a meadow and pond. Pinch to zoom and drag to look around. Tap an animal to open its collection details.</p><h3>Your progress, at a glance</h3><p>Check cleared stages, stars, discovered animals, cumulative play records, and your Infinite Mode personal best. Use earned coins to change board themes and exit styles, too.</p><h3>Cloud saves, when you want them</h3><p>Connect to Google Play Games to back up and sync your progress. You can still enjoy the puzzles without signing in. Online rankings and cloud saves require an internet connection.</p><p>Available in English, Korean, and Japanese.</p></details></section>
+  <section class="wrap related">
+    <div class="block-heading"><h2>More creations</h2><a href="/en/#work">View all</a></div>
+    <div class="grid"></div>
+  </section>
+</main>
+<footer><div class="wrap" id="policies"><a href="../privacy/#english">Privacy policy</a><a href="mailto:aaggf1112@gmail.com?subject=Animal%20Escape">Contact</a></div>
+  <div class="wrap lower">
+    <a href="/en/" class="sign">© KangJung</a>
+    <div class="elsewhere">
+      <a href="https://play.google.com/store/apps/dev?id=6993496933835765763" target="_blank" rel="noopener">Google Play</a>
+      <a href="https://ogqmarket.naver.com/creators/KangJung" target="_blank" rel="noopener">OGQ Market</a>
+      <a href="https://blog.naver.com/chicken_kangjung" target="_blank" rel="noopener">Naver Blog</a>
+      <a href="/en/tabs/blog/" target="_blank" rel="noopener">Dev notes</a>
+    </div>
+  </div>
+</footer>
+
+<dialog id="about" aria-labelledby="about-title">
+  <form method="dialog"><button aria-label="Close"><svg class="icon"><use href="#x"/></svg></button></form>
+  <img src="/assets/home/kiwi/3.png" width="120" height="104" alt="">
+  <h2 id="about-title">I’m KangJung, a web developer.</h2>
+  <p>I make apps and games and draw emoticons in my spare time.</p>
+  <a class="solid" href="/en/tabs/about" target="_blank" rel="noopener">More about me</a>
+</dialog>
+<dialog id="contact" aria-labelledby="contact-title">
+  <form method="dialog"><button aria-label="Close"><svg class="icon"><use href="#x"/></svg></button></form>
+  <h2 id="contact-title">Email</h2>
+  <p id="address">aaggf1112@gmail.com</p>
+  <div class="actions">
+    <button id="copy" aria-live="polite">Copy address</button>
+    <a class="solid" href="mailto:aaggf1112@gmail.com">Write email</a>
+  </div>
+</dialog>
+<dialog id="viewer" aria-labelledby="view-caption">
+  <form method="dialog"><button aria-label="Close"><svg class="icon"><use href="#x"/></svg></button></form>
+  <div id="picture"></div>
+  <div class="view-tools"><button id="prev">Previous</button><strong id="view-caption" aria-live="polite"></strong><button id="next">Next</button></div>
+</dialog>
 </body>
 </html>
-

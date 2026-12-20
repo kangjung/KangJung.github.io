@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="ko">
 <head>
-  <meta charset="utf-8">
+<meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#ffffff">
   <title>비밀 서재 | KangJung</title>
@@ -16,48 +16,107 @@
   <meta property="og:url" content="https://kangjung.github.io/apps/secret-shelf/">
   <meta property="og:image" content="https://kangjung.github.io/game/img/secret-shelf/cover.png">
   <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "비밀 서재", "description": "읽은 책과 마음에 남은 문장을 조용히 기록하는 독서 기록 앱", "url": "https://kangjung.github.io/apps/secret-shelf/", "image": "https://kangjung.github.io/game/img/secret-shelf/cover.png", "inLanguage": "ko", "author": {"@type": "Person", "name": "KangJung", "url": "https://kangjung.github.io/"}, "operatingSystem": "Android", "sameAs": ["https://play.google.com/store/apps/details?id=com.KangJung.secret_shelf", "https://m.onestore.co.kr/v2/ko-kr/app/0001007866"]}</script>
   <link rel="preload" href="/assets/home/font.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/home/detail-shell.css">
-  <link rel="stylesheet" href="/assets/home/product.css">
+  <link rel="stylesheet" href="/assets/home/home.css">
+  <link rel="stylesheet" href="/assets/home/work.css">
   <script>
     try {
-      const theme = localStorage.getItem('color-scheme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light')
-      document.documentElement.dataset.theme = theme
+      document.documentElement.dataset.theme = localStorage.getItem('color-scheme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light')
     } catch {}
   </script>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "비밀 서재", "description": "읽은 책과 마음에 남은 문장을 조용히 기록하는 독서 기록 앱", "url": "https://kangjung.github.io/apps/secret-shelf/", "image": "https://kangjung.github.io/game/img/secret-shelf/cover.png", "inLanguage": "ko", "author": {"@type": "Person", "name": "KangJung", "url": "https://kangjung.github.io/"}, "operatingSystem": "Android", "sameAs": ["https://play.google.com/store/apps/details?id=com.KangJung.secret_shelf", "https://m.onestore.co.kr/v2/ko-kr/app/0001007866"]}</script>
+  <script src="/assets/home/showcase.js" defer></script>
+  <script src="/assets/home/work.js" defer></script>
 </head>
-<body class="product-app" style="--accent:#84522f;--tint:#f6efe2">
-  <a class="skip" href="#main">본문으로</a>
-  <header class="kj-head"><div class="kj-wrap">
-    <a class="kj-brand" href="/">KangJung</a>
-    <nav aria-label="페이지 이동">
-      <a class="kj-back" href="/#apps">앱 목록</a>
-      <a class="kj-lang" href="en/" lang="en" hreflang="en" aria-label="English">EN</a>
+<body data-work="secret-shelf">
+<a class="skip" href="#main">본문으로 이동</a>
+<svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="moon" viewBox="0 0 24 24"><path d="M20.95 13.08A9.1 9.1 0 0 1 10.92 3.05 9.1 9.1 0 1 0 20.95 13.08Z"/></symbol>
+  <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42m0-14.14-1.42 1.42m-11.3 11.3-1.42 1.42"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><rect x="2.6" y="4.6" width="18.8" height="14.8" rx="3"/><path d="m3.8 6.5 7 5.4a2 2 0 0 0 2.4 0l7-5.4"/></symbol>
+  <symbol id="x" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+  <symbol id="plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="burger" viewBox="0 0 24 24"><path d="M3 5.5h18M3 12h18M3 18.5h18"/></symbol>
+</svg>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="/">KangJung</a>
+    <nav id="nav" aria-label="메뉴">
+      <a href="/#work">만든 것들</a>
+      <a href="/#emoticons">이모티콘</a>
+      <details class="blogs">
+        <summary>블로그</summary>
+        <div>
+          <a href="https://blog.naver.com/chicken_kangjung" target="_blank" rel="noopener"><b aria-hidden="true">N</b><span>네이버 블로그</span></a>
+          <a href="/tabs/blog/" target="_blank" rel="noopener"><b aria-hidden="true">&lt;/&gt;</b><span>개발 기록</span></a>
+        </div>
+      </details>
+      <button data-open="about">소개</button>
     </nav>
-  </div></header>
-  <main id="main">
-    <section class="hero wrap">
-      <div class="hero-copy">
-        <div class="identity"><img class="app-icon" src="/game/img/secret-shelf/icon.png" alt="" width="84" height="84"><span>앱</span></div>
-        <h1>비밀 서재</h1>
-        <p class="lead">읽은 책과 마음에 남은 문장을 조용히 기록하는 독서 기록 앱</p>
-        <div class="actions"><a class="store-button" href="https://play.google.com/store/apps/details?id=com.KangJung.secret_shelf" target="_blank" rel="noopener noreferrer">Google Play <span aria-hidden="true">↗</span></a><a class="store-button" href="https://m.onestore.co.kr/v2/ko-kr/app/0001007866" target="_blank" rel="noopener noreferrer">원스토어 <span aria-hidden="true">↗</span></a></div>
-      </div>
-      <div class="hero-media"><div class="screen-composition"><img class="screen-primary" src="/game/img/shots/secret-shelf/01.png" alt="비밀 서재 — 앱 화면" fetchpriority="high"><img class="screen-secondary" src="/game/img/shots/secret-shelf/02.png" alt="비밀 서재 — 다른 화면" loading="eager"></div></div>
-    </section>
-    <section class="highlights wrap" aria-label="주요 특징"><div><span class="highlight-number">01</span><p>표지와 책등으로 보기</p></div><div><span class="highlight-number">02</span><p>월간 독서 엽서</p></div><div><span class="highlight-number">03</span><p>연간 독서 통계</p></div></section>
-    <div class="content wrap">
-      <section class="section intro"><h2>소개</h2><p>비밀 서재는 읽은 책과 마음에 남은 문장을 차곡차곡 기록하며 나만의 책장을 완성하는 독서 기록 앱입니다.</p><p>책 제목, 읽은 날짜, 별점, 감상, 한 줄 평, 서평 위치를 정리하고, 표지 보기와 책등 보기로 내 독서 기록을 책장처럼 돌아볼 수 있습니다. 월간 독서 엽서와 연간 통계로 읽은 책의 흐름, 분야, 별점도 한눈에 확인할 수 있어요.</p><p>복잡한 가입 없이, 조용히 나만의 독서 기록을 쌓아보세요.</p></section>
-      <section class="section"><h2>주요 특징</h2><ul class="features"><li>읽은 책 기록</li><li>별점, 감상, 한 줄 평, 서평 위치 정리</li><li>표지 보기와 책등 보기</li><li>월간 독서 엽서 생성</li><li>연간 독서 통계</li><li>로그인 없는 로컬 기록</li></ul></section>
-      <section class="section"><h2>화면 보기</h2><div class="gallery"><a href="/game/img/shots/secret-shelf/01.png" target="_blank" rel="noopener"><img src="/game/img/shots/secret-shelf/01.png" alt="비밀 서재 screenshot 1" loading="lazy"></a><a href="/game/img/shots/secret-shelf/02.png" target="_blank" rel="noopener"><img src="/game/img/shots/secret-shelf/02.png" alt="비밀 서재 screenshot 2" loading="lazy"></a><a href="/game/img/shots/secret-shelf/03.png" target="_blank" rel="noopener"><img src="/game/img/shots/secret-shelf/03.png" alt="비밀 서재 screenshot 3" loading="lazy"></a><a href="/game/img/shots/secret-shelf/04.png" target="_blank" rel="noopener"><img src="/game/img/shots/secret-shelf/04.png" alt="비밀 서재 screenshot 4" loading="lazy"></a><a href="/game/img/shots/secret-shelf/05.png" target="_blank" rel="noopener"><img src="/game/img/shots/secret-shelf/05.png" alt="비밀 서재 screenshot 5" loading="lazy"></a><a href="/game/img/shots/secret-shelf/06.png" target="_blank" rel="noopener"><img src="/game/img/shots/secret-shelf/06.png" alt="비밀 서재 screenshot 6" loading="lazy"></a></div></section>
-      
-      <div class="closing">
-        <a class="back-link" href="/#apps"><span aria-hidden="true">←</span> 앱 목록</a>
-        <div class="actions"><a class="store-button" href="https://play.google.com/store/apps/details?id=com.KangJung.secret_shelf" target="_blank" rel="noopener noreferrer">Google Play <span aria-hidden="true">↗</span></a><a class="store-button" href="https://m.onestore.co.kr/v2/ko-kr/app/0001007866" target="_blank" rel="noopener noreferrer">원스토어 <span aria-hidden="true">↗</span></a></div>
-      </div>
+    <div class="utils">
+      <a class="language" href="/apps/secret-shelf/en/" lang="en" hreflang="en" aria-label="English">EN</a>
+      <button id="theme" aria-label="어두운 화면으로 전환"><svg class="icon"><use href="#moon"/></svg></button>
+      <button id="menu" aria-label="메뉴" aria-expanded="false" aria-controls="nav"><svg class="icon"><use href="#burger"/></svg></button>
     </div>
-  </main>
-  <footer class="site-footer"><div class="wrap footer-inner"><span>© KangJung</span><nav><a href="/privacy">개인정보 처리방침</a><a href="mailto:aaggf1112@gmail.com">문의</a></nav></div></footer>
+  </div>
+</header>
+<main id="main">
+  <div class="spotlight" data-slug="secret-shelf" style="--tone:#f0dfcb">
+    <div class="wrap composition">
+      <div class="copy">
+        <div class="crumb">
+          <a href="/#work"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.4"/><rect x="14" y="3" width="7" height="7" rx="1.4"/><rect x="3" y="14" width="7" height="7" rx="1.4"/><rect x="14" y="14" width="7" height="7" rx="1.4"/></svg>만든 것들</a>
+          <span class="sep">/</span><a href="/#apps">앱</a>
+        </div>
+        <h1 id="title">비밀 서재</h1>
+        <p>읽은 책을 한 권씩 꽂아 두는 책장이에요.<br>짧은 감상이나 마음에 남은 문장도 적어 둬요.</p>
+        <div class="places" id="download"><a class="solid" href="https://play.google.com/store/apps/details?id=com.KangJung.secret_shelf" target="_blank" rel="noopener noreferrer">Google Play</a><a class="extra" href="https://mysecretshelf.vercel.app/bookshelf" target="_blank" rel="noopener noreferrer">웹에서 열기</a><a class="extra" href="https://m.onestore.co.kr/v2/ko-kr/app/0001007866" target="_blank" rel="noopener noreferrer">원스토어</a></div>
+      </div>
+      <div class="art phones" data-item="secret-shelf" aria-hidden="true"><span class="phone"><img alt="" src="/assets/home/work/secret-shelf-01.webp" fetchpriority="high"></span><span class="phone"><img alt="" src="/assets/home/work/secret-shelf-02.webp" fetchpriority="high"></span></div>
+    </div>
+  </div>
+  <section class="wrap gallery" id="screenshots">
+    <div class="block-heading"><h2>앱 화면</h2></div>
+    <div class="tiles shots-secret-shelf" style="--cols:6" data-count="6"><a href="/game/img/shots/secret-shelf/01.png" class="shot" aria-label="책장 · 크게 보기"><img src="/game/img/shots/secret-shelf/01.png" alt="책장" loading="lazy" decoding="async"></a><a href="/game/img/shots/secret-shelf/02.png" class="shot" aria-label="독서 기록 · 크게 보기"><img src="/game/img/shots/secret-shelf/02.png" alt="독서 기록" loading="lazy" decoding="async"></a><a href="/game/img/shots/secret-shelf/03.png" class="shot" aria-label="마음에 남은 문장 · 크게 보기"><img src="/game/img/shots/secret-shelf/03.png" alt="마음에 남은 문장" loading="lazy" decoding="async"></a><a href="/game/img/shots/secret-shelf/04.png" class="shot" aria-label="독서 통계 · 크게 보기"><img src="/game/img/shots/secret-shelf/04.png" alt="독서 통계" loading="lazy" decoding="async"></a><a href="/game/img/shots/secret-shelf/05.png" class="shot" aria-label="월간 독서 엽서 · 크게 보기"><img src="/game/img/shots/secret-shelf/05.png" alt="월간 독서 엽서" loading="lazy" decoding="async"></a><a href="/game/img/shots/secret-shelf/06.png" class="shot" aria-label="책등으로 보기 · 크게 보기"><img src="/game/img/shots/secret-shelf/06.png" alt="책등으로 보기" loading="lazy" decoding="async"></a></div>
+  </section>
+  <section class="wrap notes"><details><summary>앱 소개</summary><p>비밀 서재는 읽은 책과 마음에 남은 문장을 차곡차곡 기록하며 나만의 책장을 완성하는 독서 기록 앱입니다.</p><p>책 제목, 읽은 날짜, 별점, 감상, 한 줄 평, 서평 위치를 정리하고, 표지 보기와 책등 보기로 내 독서 기록을 책장처럼 돌아볼 수 있습니다. 월간 독서 엽서와 연간 통계로 읽은 책의 흐름, 분야, 별점도 한눈에 확인할 수 있어요.</p><p>복잡한 가입 없이, 조용히 나만의 독서 기록을 쌓아보세요.</p><ul><li>읽은 책 기록</li><li>별점, 감상, 한 줄 평, 서평 위치 정리</li><li>표지 보기와 책등 보기</li><li>월간 독서 엽서 생성</li><li>연간 독서 통계</li><li>로그인 없는 로컬 기록</li></ul></details></section>
+  <section class="wrap related">
+    <div class="block-heading"><h2>다른 작품</h2><a href="/#work">전체 보기</a></div>
+    <div class="grid"></div>
+  </section>
+</main>
+<footer><div class="wrap" id="policies"><a href="/privacy">개인정보 처리방침</a><a href="mailto:aaggf1112@gmail.com">문의하기</a></div>
+  <div class="wrap lower">
+    <a href="/" class="sign">© KangJung</a>
+    <div class="elsewhere">
+      <a href="https://play.google.com/store/apps/dev?id=6993496933835765763" target="_blank" rel="noopener">Google Play</a>
+      <a href="https://ogqmarket.naver.com/creators/KangJung" target="_blank" rel="noopener">OGQ 마켓</a>
+      <a href="https://blog.naver.com/chicken_kangjung" target="_blank" rel="noopener">네이버 블로그</a>
+      <a href="/tabs/blog/" target="_blank" rel="noopener">개발 기록</a>
+    </div>
+  </div>
+</footer>
+
+<dialog id="about" aria-labelledby="about-title">
+  <form method="dialog"><button aria-label="닫기"><svg class="icon"><use href="#x"/></svg></button></form>
+  <img src="/assets/home/kiwi/3.png" width="120" height="104" alt="">
+  <h2 id="about-title">웹 개발자 강정입니다.</h2>
+  <p>취미로 앱과 게임을 만들고 이모티콘을 그립니다.</p>
+  <a class="solid" href="/tabs/about" target="_blank" rel="noopener">소개 페이지</a>
+</dialog>
+<dialog id="contact" aria-labelledby="contact-title">
+  <form method="dialog"><button aria-label="닫기"><svg class="icon"><use href="#x"/></svg></button></form>
+  <h2 id="contact-title">이메일</h2>
+  <p id="address">aaggf1112@gmail.com</p>
+  <div class="actions">
+    <button id="copy" aria-live="polite">주소 복사</button>
+    <a class="solid" href="mailto:aaggf1112@gmail.com">메일 쓰기</a>
+  </div>
+</dialog>
+<dialog id="viewer" aria-labelledby="view-caption">
+  <form method="dialog"><button aria-label="닫기"><svg class="icon"><use href="#x"/></svg></button></form>
+  <div id="picture"></div>
+  <div class="view-tools"><button id="prev">이전</button><strong id="view-caption" aria-live="polite"></strong><button id="next">다음</button></div>
+</dialog>
 </body>
 </html>

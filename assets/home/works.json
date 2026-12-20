@@ -1,0 +1,6 @@
+---
+layout: null
+---
+{% capture works_file %}{% include works.html %}{% endcapture %}
+{% assign data_start = '<script id="works-data" type="application/json">' %}
+{{ works_file | split: data_start | last | split: '</script>' | first | strip }}

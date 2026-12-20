@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
+<meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#ffffff">
   <title>My Travel Pins | KangJung</title>
@@ -16,48 +16,107 @@
   <meta property="og:url" content="https://kangjung.github.io/apps/my-travel-pins/en/">
   <meta property="og:image" content="https://kangjung.github.io/game/img/my-travel-pins/cover-en.png">
   <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "My Travel Pins", "description": "Track countries and trips on your personal world map.", "url": "https://kangjung.github.io/apps/my-travel-pins/en/", "image": "https://kangjung.github.io/game/img/my-travel-pins/cover-en.png", "inLanguage": "en", "author": {"@type": "Person", "name": "KangJung", "url": "https://kangjung.github.io/"}, "operatingSystem": "Android", "sameAs": ["https://play.google.com/store/apps/details?id=com.KangJung.mytravelpins"]}</script>
   <link rel="preload" href="/assets/home/font.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/home/detail-shell.css">
-  <link rel="stylesheet" href="/assets/home/product.css">
+  <link rel="stylesheet" href="/assets/home/home.css">
+  <link rel="stylesheet" href="/assets/home/work.css">
   <script>
     try {
-      const theme = localStorage.getItem('color-scheme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light')
-      document.documentElement.dataset.theme = theme
+      document.documentElement.dataset.theme = localStorage.getItem('color-scheme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light')
     } catch {}
   </script>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "My Travel Pins", "description": "Track countries and trips on your personal world map.", "url": "https://kangjung.github.io/apps/my-travel-pins/en/", "image": "https://kangjung.github.io/game/img/my-travel-pins/cover-en.png", "inLanguage": "en", "author": {"@type": "Person", "name": "KangJung", "url": "https://kangjung.github.io/"}, "operatingSystem": "Android", "sameAs": ["https://play.google.com/store/apps/details?id=com.KangJung.mytravelpins"]}</script>
+  <script src="/assets/home/showcase.js" defer></script>
+  <script src="/assets/home/work.js" defer></script>
 </head>
-<body class="product-app" style="--accent:#176b87;--tint:#eef6f5">
-  <a class="skip" href="#main">Skip to content</a>
-  <header class="kj-head"><div class="kj-wrap">
-    <a class="kj-brand" href="/en/">KangJung</a>
-    <nav aria-label="Page navigation">
-      <a class="kj-back" href="/en/#apps">All apps</a>
-      <a class="kj-lang" href="../" lang="ko" hreflang="ko" aria-label="한국어">KO</a>
+<body data-work="my-travel-pins">
+<a class="skip" href="#main">Skip to content</a>
+<svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="moon" viewBox="0 0 24 24"><path d="M20.95 13.08A9.1 9.1 0 0 1 10.92 3.05 9.1 9.1 0 1 0 20.95 13.08Z"/></symbol>
+  <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42m0-14.14-1.42 1.42m-11.3 11.3-1.42 1.42"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><rect x="2.6" y="4.6" width="18.8" height="14.8" rx="3"/><path d="m3.8 6.5 7 5.4a2 2 0 0 0 2.4 0l7-5.4"/></symbol>
+  <symbol id="x" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+  <symbol id="plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="burger" viewBox="0 0 24 24"><path d="M3 5.5h18M3 12h18M3 18.5h18"/></symbol>
+</svg>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="/en/">KangJung</a>
+    <nav id="nav" aria-label="Menu">
+      <a href="/en/#work">Creations</a>
+      <a href="/en/#emoticons">Emoticons</a>
+      <details class="blogs">
+        <summary>Blog</summary>
+        <div>
+          <a href="https://blog.naver.com/chicken_kangjung" target="_blank" rel="noopener"><b aria-hidden="true">N</b><span>Naver Blog</span></a>
+          <a href="/en/tabs/blog/" target="_blank" rel="noopener"><b aria-hidden="true">&lt;/&gt;</b><span>Dev notes</span></a>
+        </div>
+      </details>
+      <button data-open="about">About</button>
     </nav>
-  </div></header>
-  <main id="main">
-    <section class="hero wrap">
-      <div class="hero-copy">
-        <div class="identity"><img class="app-icon" src="/game/img/my-travel-pins/icon.png" alt="" width="84" height="84"><span>Apps</span></div>
-        <h1>My Travel Pins</h1>
-        <p class="lead">Track countries and trips on your personal world map.</p>
-        <div class="actions"><a class="store-button" href="https://play.google.com/store/apps/details?id=com.KangJung.mytravelpins" target="_blank" rel="noopener noreferrer">Google Play <span aria-hidden="true">↗</span></a></div>
-      </div>
-      <div class="hero-media"><div class="screen-composition"><img class="screen-primary" src="/game/img/shots/my-travel-pins/01_ko_store_mockup.png" alt="My Travel Pins — app screen" fetchpriority="high"><img class="screen-secondary" src="/game/img/shots/my-travel-pins/02_ko_store_mockup.png" alt="My Travel Pins — another screen" loading="eager"></div></div>
-    </section>
-    <section class="highlights wrap" aria-label="Highlights"><div><span class="highlight-number">01</span><p>Countries &amp; cities</p></div><div><span class="highlight-number">02</span><p>Routes &amp; travel stats</p></div><div><span class="highlight-number">03</span><p>Share your map</p></div></section>
-    <div class="content wrap">
-      <section class="section intro"><h2>About</h2><p>My Travel Pins is a private travel tracker for marking every country and city you have visited on your own world map.</p><p>Color visited countries and regions, group places into trips, and draw travel routes on the map. Review country, city, and continent statistics, add your map to a home screen widget, and share it as an image.</p><p>The app works offline with no account or sign-in, and all travel data stays on your device. JSON backup and CSV import/export are also supported.</p></section>
-      
-      <section class="section"><h2>Screenshots</h2><div class="gallery"><a href="/game/img/shots/my-travel-pins/01_ko_store_mockup.png" target="_blank" rel="noopener"><img src="/game/img/shots/my-travel-pins/01_ko_store_mockup.png" alt="My Travel Pins screenshot 1" loading="lazy"></a><a href="/game/img/shots/my-travel-pins/02_ko_store_mockup.png" target="_blank" rel="noopener"><img src="/game/img/shots/my-travel-pins/02_ko_store_mockup.png" alt="My Travel Pins screenshot 2" loading="lazy"></a><a href="/game/img/shots/my-travel-pins/03_ko_store_mockup.png" target="_blank" rel="noopener"><img src="/game/img/shots/my-travel-pins/03_ko_store_mockup.png" alt="My Travel Pins screenshot 3" loading="lazy"></a><a href="/game/img/shots/my-travel-pins/04_ko_store_mockup.png" target="_blank" rel="noopener"><img src="/game/img/shots/my-travel-pins/04_ko_store_mockup.png" alt="My Travel Pins screenshot 4" loading="lazy"></a><a href="/game/img/shots/my-travel-pins/05_ko_store_mockup.png" target="_blank" rel="noopener"><img src="/game/img/shots/my-travel-pins/05_ko_store_mockup.png" alt="My Travel Pins screenshot 5" loading="lazy"></a><a href="/game/img/shots/my-travel-pins/06_ko_store_mockup.png" target="_blank" rel="noopener"><img src="/game/img/shots/my-travel-pins/06_ko_store_mockup.png" alt="My Travel Pins screenshot 6" loading="lazy"></a><a href="/game/img/shots/my-travel-pins/07_ko_store_mockup.png" target="_blank" rel="noopener"><img src="/game/img/shots/my-travel-pins/07_ko_store_mockup.png" alt="My Travel Pins screenshot 7" loading="lazy"></a></div></section>
-      
-      <div class="closing">
-        <a class="back-link" href="/en/#apps"><span aria-hidden="true">←</span> All apps</a>
-        <div class="actions"><a class="store-button" href="https://play.google.com/store/apps/details?id=com.KangJung.mytravelpins" target="_blank" rel="noopener noreferrer">Google Play <span aria-hidden="true">↗</span></a></div>
-      </div>
+    <div class="utils">
+      <a class="language" href="/apps/my-travel-pins/" lang="ko" hreflang="ko" aria-label="한국어">KO</a>
+      <button id="theme" aria-label="Switch to dark mode"><svg class="icon"><use href="#moon"/></svg></button>
+      <button id="menu" aria-label="Menu" aria-expanded="false" aria-controls="nav"><svg class="icon"><use href="#burger"/></svg></button>
     </div>
-  </main>
-  <footer class="site-footer"><div class="wrap footer-inner"><span>© KangJung</span><nav><a href="/privacy">Privacy policy</a><a href="mailto:aaggf1112@gmail.com">Contact</a></nav></div></footer>
+  </div>
+</header>
+<main id="main">
+  <div class="spotlight" data-slug="my-travel-pins" style="--tone:#e3e5d4">
+    <div class="wrap composition">
+      <div class="copy">
+        <div class="crumb">
+          <a href="/en/#work"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.4"/><rect x="14" y="3" width="7" height="7" rx="1.4"/><rect x="3" y="14" width="7" height="7" rx="1.4"/><rect x="14" y="14" width="7" height="7" rx="1.4"/></svg>Creations</a>
+          <span class="sep">/</span><a href="/en/#apps">App</a>
+        </div>
+        <h1 id="title">My Travel Pins</h1>
+        <p>Drop a pin in each city you visit. Trace the route you took on each trip.</p>
+        <div class="places" id="download"><a class="solid" href="https://play.google.com/store/apps/details?id=com.KangJung.mytravelpins" target="_blank" rel="noopener noreferrer">Google Play</a></div>
+      </div>
+      <div class="art badge" data-item="my-travel-pins" aria-hidden="true"><img alt="" src="/assets/home/work/my-travel-pins.webp" fetchpriority="high"></div>
+    </div>
+  </div>
+  <section class="wrap gallery" id="screenshots">
+    <div class="block-heading"><h2>App screens</h2></div>
+    <div class="tiles shots-my-travel-pins" style="--cols:4" data-count="7"><a href="/game/img/shots/my-travel-pins/01_ko_store_mockup.png" class="shot" aria-label="My Travel Pins · App screens 1 · Enlarge"><img src="/game/img/shots/my-travel-pins/01_ko_store_mockup.png" alt="My Travel Pins · App screens 1" loading="lazy" decoding="async"></a><a href="/game/img/shots/my-travel-pins/02_ko_store_mockup.png" class="shot" aria-label="My Travel Pins · App screens 2 · Enlarge"><img src="/game/img/shots/my-travel-pins/02_ko_store_mockup.png" alt="My Travel Pins · App screens 2" loading="lazy" decoding="async"></a><a href="/game/img/shots/my-travel-pins/03_ko_store_mockup.png" class="shot" aria-label="My Travel Pins · App screens 3 · Enlarge"><img src="/game/img/shots/my-travel-pins/03_ko_store_mockup.png" alt="My Travel Pins · App screens 3" loading="lazy" decoding="async"></a><a href="/game/img/shots/my-travel-pins/04_ko_store_mockup.png" class="shot" aria-label="My Travel Pins · App screens 4 · Enlarge"><img src="/game/img/shots/my-travel-pins/04_ko_store_mockup.png" alt="My Travel Pins · App screens 4" loading="lazy" decoding="async"></a><a href="/game/img/shots/my-travel-pins/05_ko_store_mockup.png" class="shot" aria-label="My Travel Pins · App screens 5 · Enlarge"><img src="/game/img/shots/my-travel-pins/05_ko_store_mockup.png" alt="My Travel Pins · App screens 5" loading="lazy" decoding="async"></a><a href="/game/img/shots/my-travel-pins/06_ko_store_mockup.png" class="shot" aria-label="My Travel Pins · App screens 6 · Enlarge"><img src="/game/img/shots/my-travel-pins/06_ko_store_mockup.png" alt="My Travel Pins · App screens 6" loading="lazy" decoding="async"></a><a href="/game/img/shots/my-travel-pins/07_ko_store_mockup.png" class="shot" aria-label="My Travel Pins · App screens 7 · Enlarge"><img src="/game/img/shots/my-travel-pins/07_ko_store_mockup.png" alt="My Travel Pins · App screens 7" loading="lazy" decoding="async"></a></div>
+  </section>
+  <section class="wrap notes"><details><summary>About the app</summary><p>My Travel Pins is a private travel tracker for marking every country and city you have visited on your own world map.</p><p>Color visited countries and regions, group places into trips, and draw travel routes on the map. Review country, city, and continent statistics, add your map to a home screen widget, and share it as an image.</p><p>The app works offline with no account or sign-in, and all travel data stays on your device. JSON backup and CSV import/export are also supported.</p></details></section>
+  <section class="wrap related">
+    <div class="block-heading"><h2>More creations</h2><a href="/en/#work">View all</a></div>
+    <div class="grid"></div>
+  </section>
+</main>
+<footer><div class="wrap" id="policies"><a href="/privacy">Privacy policy</a><a href="mailto:aaggf1112@gmail.com">Contact</a></div>
+  <div class="wrap lower">
+    <a href="/en/" class="sign">© KangJung</a>
+    <div class="elsewhere">
+      <a href="https://play.google.com/store/apps/dev?id=6993496933835765763" target="_blank" rel="noopener">Google Play</a>
+      <a href="https://ogqmarket.naver.com/creators/KangJung" target="_blank" rel="noopener">OGQ Market</a>
+      <a href="https://blog.naver.com/chicken_kangjung" target="_blank" rel="noopener">Naver Blog</a>
+      <a href="/en/tabs/blog/" target="_blank" rel="noopener">Dev notes</a>
+    </div>
+  </div>
+</footer>
+
+<dialog id="about" aria-labelledby="about-title">
+  <form method="dialog"><button aria-label="Close"><svg class="icon"><use href="#x"/></svg></button></form>
+  <img src="/assets/home/kiwi/3.png" width="120" height="104" alt="">
+  <h2 id="about-title">I’m KangJung, a web developer.</h2>
+  <p>I make apps and games and draw emoticons in my spare time.</p>
+  <a class="solid" href="/en/tabs/about" target="_blank" rel="noopener">More about me</a>
+</dialog>
+<dialog id="contact" aria-labelledby="contact-title">
+  <form method="dialog"><button aria-label="Close"><svg class="icon"><use href="#x"/></svg></button></form>
+  <h2 id="contact-title">Email</h2>
+  <p id="address">aaggf1112@gmail.com</p>
+  <div class="actions">
+    <button id="copy" aria-live="polite">Copy address</button>
+    <a class="solid" href="mailto:aaggf1112@gmail.com">Write email</a>
+  </div>
+</dialog>
+<dialog id="viewer" aria-labelledby="view-caption">
+  <form method="dialog"><button aria-label="Close"><svg class="icon"><use href="#x"/></svg></button></form>
+  <div id="picture"></div>
+  <div class="view-tools"><button id="prev">Previous</button><strong id="view-caption" aria-live="polite"></strong><button id="next">Next</button></div>
+</dialog>
 </body>
 </html>

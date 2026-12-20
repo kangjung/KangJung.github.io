@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="ko">
 <head>
-  <meta charset="utf-8">
+<meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#edf3d9">
   <title>Spin Harvest · 빙글빙글 수확 농장</title>
@@ -12,48 +12,99 @@
   <meta property="og:description" content="토마토, 사과, 큰 호박이 기다리는 4개 밭 · 61개 3D 퍼즐. 지금 수확을 시작하세요.">
   <meta property="og:image" content="https://kangjung.github.io/games/spin-harvest/images/icon.png">
   <link rel="icon" href="images/icon.png" type="image/png">
-  <link rel="stylesheet" href="landing.css?v=20261122-1">
   <link rel="preload" href="/assets/home/font.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/home/detail-shell.css">
-  <link rel="stylesheet" href="/assets/home/custom-detail.css">
+  <link rel="stylesheet" href="/assets/home/home.css">
+  <link rel="stylesheet" href="/assets/home/work.css">
+  <script>
+    try {
+      document.documentElement.dataset.theme = localStorage.getItem('color-scheme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light')
+    } catch {}
+  </script>
+  <script src="/assets/home/showcase.js" defer></script>
+  <script src="/assets/home/work.js" defer></script>
 </head>
-<body class="kj-project spin-harvest">
-  <a class="skip" href="#main">본문으로 이동</a>
-  <header class="kj-head">
-    <div class="kj-wrap">
-      <a class="kj-brand" href="/">KangJung</a>
-      <nav aria-label="페이지 이동">
-        <a class="kj-back" href="/#games">게임 목록</a>
-        <span class="kj-links"><a href="#how">플레이 방법</a><a href="/game/SpinHarvest/?v=touch-20261126">게임 시작</a></span>
-      </nav>
+<body data-work="spin-harvest">
+<a class="skip" href="#main">본문으로 이동</a>
+<svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="moon" viewBox="0 0 24 24"><path d="M20.95 13.08A9.1 9.1 0 0 1 10.92 3.05 9.1 9.1 0 1 0 20.95 13.08Z"/></symbol>
+  <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42m0-14.14-1.42 1.42m-11.3 11.3-1.42 1.42"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><rect x="2.6" y="4.6" width="18.8" height="14.8" rx="3"/><path d="m3.8 6.5 7 5.4a2 2 0 0 0 2.4 0l7-5.4"/></symbol>
+  <symbol id="x" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+  <symbol id="plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="burger" viewBox="0 0 24 24"><path d="M3 5.5h18M3 12h18M3 18.5h18"/></symbol>
+</svg>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="/">KangJung</a>
+    <nav id="nav" aria-label="메뉴">
+      <a href="/#work">만든 것들</a>
+      <a href="/#emoticons">이모티콘</a>
+      <details class="blogs">
+        <summary>블로그</summary>
+        <div>
+          <a href="https://blog.naver.com/chicken_kangjung" target="_blank" rel="noopener"><b aria-hidden="true">N</b><span>네이버 블로그</span></a>
+          <a href="/tabs/blog/" target="_blank" rel="noopener"><b aria-hidden="true">&lt;/&gt;</b><span>개발 기록</span></a>
+        </div>
+      </details>
+      <a href="/tabs/about">소개</a>
+    </nav>
+    <div class="utils">
+      
+      <button id="theme" aria-label="어두운 화면으로 전환"><svg class="icon"><use href="#moon"/></svg></button>
+      <button id="menu" aria-label="메뉴" aria-expanded="false" aria-controls="nav"><svg class="icon"><use href="#burger"/></svg></button>
     </div>
-  </header>
-  <main id="main">
-    <section class="wrap hero">
-      <div class="hero-copy">
-        <a class="project-name" href="./"><img src="images/icon.png" width="48" height="48" alt=""><span>Spin Harvest<small>빙글빙글 수확 농장</small></span></a>
-        <h1>빙글 돌리면,<br><em>한 바구니 가득!</em></h1>
-        <p class="intro">길을 돌리고 과일을 굴려 보세요.<br>토마토는 차곡차곡, 사과는 알맞은 바구니로.<br>큰 호박은 길을 바꾸는 열쇠가 돼요.</p>
-        <a class="play" href="/game/SpinHarvest/?v=touch-20261126">지금 수확하기</a>
-        <p class="play-note">설치 없이 브라우저에서 · 무료 플레이 · 광고 포함</p>
-        <div class="facts"><span><strong>4</strong> 개의 밭</span><span><strong>61</strong> 개의 퍼즐</span><span><strong>3</strong> 가지 농작물</span></div>
+  </div>
+</header>
+<main id="main">
+  <div class="spotlight" data-slug="spin-harvest" style="--tone:#d9edbc">
+    <div class="wrap composition">
+      <div class="copy">
+        <div class="crumb">
+          <a href="/#work"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.4"/><rect x="14" y="3" width="7" height="7" rx="1.4"/><rect x="3" y="14" width="7" height="7" rx="1.4"/><rect x="14" y="14" width="7" height="7" rx="1.4"/></svg>만든 것들</a>
+          <span class="sep">/</span><a href="/#games">게임</a>
+        </div>
+        <h1 id="title">Spin Harvest</h1>
+        <p>미로를 돌려 과일을 바구니에 담아요.<br>큰 호박으로 틈을 막아 길을 낼 수도 있어요.</p>
+        <div class="places" id="download"><a class="solid" href="/game/SpinHarvest/?v=touch-20261126" target="_blank" rel="noopener noreferrer">게임 시작</a></div>
       </div>
-      <figure class="hero-shot"><img src="images/gameplay-touch-20261126.png" width="310" height="552" alt="나무 미로를 돌려 토마토를 아래 바구니로 보내는 실제 게임 화면" fetchpriority="high"><figcaption>돌리고, 굴리고, 수확!</figcaption></figure>
-    </section>
-    <section id="how" class="how">
-      <div class="wrap how-inner"><div><p class="eyebrow">손끝으로 시작하는 첫 수확</p><h2>가장자리를 잡고 빙글.<br> 출구를 맞추면 손을 떼요.</h2></div><div class="how-copy"><p>미로 가장자리를 손가락으로 잡고, 원을 따라 돌려 보세요. 출구를 바구니 위로 향하게 하고 손을 떼면 과일이 굴러가요.</p><p>화면 아래 좌우 버튼도 사용할 수 있어요. 컴퓨터에서는 원형 마우스 드래그와 <kbd>A</kbd> <kbd>D</kbd>, 방향키로 조작할 수 있어요.</p><p class="quiet">첫 판에서 짧게 알려드려요. 1번 밭 5판에는 토마토 20개가 쏟아지는 대풍작이 기다려요. 18개만 담아도 성공!</p></div></div>
-    </section>
-    <section class="wrap crops">
-      <div><p class="eyebrow">같은 회전, 다른 해법</p><h2>세 친구의<br> 서로 다른 수확법</h2></div>
-      <div class="crop-list">
-        <article><img src="images/tomato.png" width="80" height="80" alt=""><div><h3>토마토는 데굴데굴</h3><p>출구를 찾고 방향을 바꾸며, 회전의 감각을 익혀요.</p></div></article>
-        <article><img src="images/apple.png" width="80" height="80" alt=""><div><h3>사과는 제 바구니로</h3><p>색과 모양을 보고 골라 담아요. 무엇을 먼저 보낼까요?</p></div></article>
-        <article><img src="images/pumpkin.png" width="80" height="80" alt=""><div><h3>호박은 딱 맞는 집으로</h3><p>큰 몸으로 틈을 막고 문을 열어요. 다른 과일이 갈 길을 만들어 주세요.</p></div></article>
-      </div>
-    </section>
-    <section class="wrap journey"><p class="eyebrow">한 밭씩, 천천히</p><h2>첫 토마토부터 풍성한 수확까지</h2><ol><li><strong>첫 수확</strong><span>돌리고, 멈추고, 길 찾기</span></li><li><strong>알록달록 수확</strong><span>과일을 나누어 배달하기</span></li><li><strong>커다란 호박의 길</strong><span>크기와 호박 홈 활용하기</span></li><li><strong>풍성한 수확</strong><span>문과 경로, 배달 순서 조합하기</span></li></ol><p>한 판을 수확하면 다음 판이 열려요.<br>별과 진행 상황은 플레이한 브라우저에 저장돼요.</p></section>
-    <section class="wrap closing"><h2>오늘의 첫 수확, 해볼까요?</h2><a class="play" href="/game/SpinHarvest/?v=touch-20261126">농장으로 가기</a><p>세로 화면으로 플레이하면 더 편해요.</p></section>
-  </main>
-  <footer class="wrap"><span>Spin Harvest · KangJung</span><nav aria-label="사이트 정보"><a href="/">KangJung</a><a href="/privacy.html">개인정보처리방침</a><a href="/game/SpinHarvest/OFL.txt">글꼴 라이선스</a></nav></footer>
+      <div class="art badge" data-item="spin-harvest" aria-hidden="true"><img alt="" src="images/icon.png" fetchpriority="high"></div>
+    </div>
+  </div>
+  <section class="wrap gallery" id="screenshots">
+    <div class="block-heading"><h2>게임 화면</h2></div>
+    <div class="tiles shots-spin-harvest" style="--cols:1" data-count="1"><a href="images/gameplay-touch-20261126.png" class="shot" aria-label="미로를 돌려 토마토를 바구니에 담는 모습 · 크게 보기"><img src="images/gameplay-touch-20261126.png" alt="미로를 돌려 토마토를 바구니에 담는 모습" loading="lazy" decoding="async"></a></div>
+  </section>
+  <section class="wrap notes"><details id="how"><summary>플레이 방법</summary><p>손끝으로 시작하는 첫 수확</p><p>미로 가장자리를 손가락으로 잡고, 원을 따라 돌려 보세요. 출구를 바구니 위로 향하게 하고 손을 떼면 과일이 굴러가요.</p><p>화면 아래 좌우 버튼도 사용할 수 있어요. 컴퓨터에서는 원형 마우스 드래그와 <kbd>A</kbd> <kbd>D</kbd>, 방향키로 조작할 수 있어요.</p><p>첫 판에서 짧게 알려드려요. 1번 밭 5판에는 토마토 20개가 쏟아지는 대풍작이 기다려요. 18개만 담아도 성공!</p><p>4개의 밭에 총 61개의 퍼즐이 있어요. 세로 화면에서 무료로 플레이할 수 있고 광고가 포함돼요.</p><img src="images/tomato.png" width="80" height="80" alt=""><div><h3>토마토는 데굴데굴</h3><p>출구를 찾고 방향을 바꾸며, 회전의 감각을 익혀요.</p></div><img src="images/apple.png" width="80" height="80" alt=""><div><h3>사과는 제 바구니로</h3><p>색과 모양을 보고 골라 담아요. 무엇을 먼저 보낼까요?</p></div><img src="images/pumpkin.png" width="80" height="80" alt=""><div><h3>호박은 딱 맞는 집으로</h3><p>큰 몸으로 틈을 막고 문을 열어요. 다른 과일이 갈 길을 만들어 주세요.</p></div></details></section>
+  <section class="wrap related">
+    <div class="block-heading"><h2>다른 작품</h2><a href="/#work">전체 보기</a></div>
+    <div class="grid"></div>
+  </section>
+</main>
+<footer><div class="wrap" id="policies"><a href="/privacy.html">개인정보 처리방침</a><a href="/game/SpinHarvest/OFL.txt">글꼴 라이선스</a><a href="mailto:aaggf1112@gmail.com">문의하기</a></div>
+  <div class="wrap lower">
+    <a href="/" class="sign">© KangJung</a>
+    <div class="elsewhere">
+      <a href="https://play.google.com/store/apps/dev?id=6993496933835765763" target="_blank" rel="noopener">Google Play</a>
+      <a href="https://ogqmarket.naver.com/creators/KangJung" target="_blank" rel="noopener">OGQ 마켓</a>
+      <a href="https://blog.naver.com/chicken_kangjung" target="_blank" rel="noopener">네이버 블로그</a>
+      <a href="/tabs/blog/" target="_blank" rel="noopener">개발 기록</a>
+    </div>
+  </div>
+</footer>
+
+<dialog id="contact" aria-labelledby="contact-title">
+  <form method="dialog"><button aria-label="닫기"><svg class="icon"><use href="#x"/></svg></button></form>
+  <h2 id="contact-title">이메일</h2>
+  <p id="address">aaggf1112@gmail.com</p>
+  <div class="actions">
+    <button id="copy" aria-live="polite">주소 복사</button>
+    <a class="solid" href="mailto:aaggf1112@gmail.com">메일 쓰기</a>
+  </div>
+</dialog>
+<dialog id="viewer" aria-labelledby="view-caption">
+  <form method="dialog"><button aria-label="닫기"><svg class="icon"><use href="#x"/></svg></button></form>
+  <div id="picture"></div>
+  <div class="view-tools"><button id="prev">이전</button><strong id="view-caption" aria-live="polite"></strong><button id="next">다음</button></div>
+</dialog>
 </body>
 </html>

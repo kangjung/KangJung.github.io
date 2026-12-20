@@ -189,3 +189,11 @@ dialog>.solid,.actions{gap:10px;margin-top:16px}
 
 .art.label{font-weight:820;letter-spacing:-.04em;font-size:clamp(1.2rem,2vw,2rem);padding:1rem;text-align:center;color:#172b1a}
 .art.label[data-item=city-heist]{color:#fff}
+
+@view-transition{navigation:auto}
+@media(prefers-reduced-motion:reduce){@view-transition{navigation:none}}
+@media(prefers-reduced-motion:no-preference){
+ ::view-transition-image-pair(selected-work){overflow:clip}
+ ::view-transition-group(selected-work){animation-duration:.32s;animation-timing-function:cubic-bezier(.22,.75,.25,1)}
+ ::view-transition-old(root),::view-transition-new(root){animation-duration:.21s}
+}
