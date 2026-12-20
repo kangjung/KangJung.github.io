@@ -7,7 +7,6 @@
 }
 :root[data-theme=dark]{
   color-scheme:dark;--paper:#121c29;--ink:#f3f7ff;--muted:#b2bece;--line:#344153;--soft:#233145;--blue:#91c7ff;
-  --hero:white;--sub:#e0eeff;--social:#f2f7ff1c
 }
 *{box-sizing:border-box}
 body,h1,h2,h3,p{margin:0}
@@ -59,9 +58,13 @@ h1{font-size:clamp(3.35rem,4.55vw,4.75rem);line-height:1.115;font-weight:815;let
 .github{mask-image:url(github.svg)}
 .itch{mask-image:url(itch.svg)}
 .social .icon{width:20px;height:20px}
-[data-theme=dark] .hero{background:#3f5355}
-[data-theme=dark] .landscape{filter:brightness(.35)}
-[data-theme=dark] .social>*{border-color:#ffffff36}
+/* Both original illustrations share the same light wall and desk coordinates. */
+[data-theme=dark] .studio{background:url(artist-studio-night.webp) center bottom / 100% 100% no-repeat}
+[data-theme=dark] .landscape{display:none}
+/* Keep the moon inside the capped banner on wide displays. */
+@media(min-width:1762px){
+  [data-theme=dark] .studio{width:calc(var(--scene-height) * 2048 / 682);left:auto;right:0;transform:none}
+}
 .shelf{padding-block:clamp(40px,3.9vw,70px) 85px;min-height:min(580px,54vh)}
 .work-head,.row,.lower{justify-content:space-between}
 .work-head{gap:20px;margin-bottom:25px}
@@ -152,6 +155,10 @@ dialog>.solid,.actions{gap:10px;margin-top:16px}
   .hero p{font-size:1.05rem;margin-top:.8rem}.social{margin-top:1.2rem}.social>*{height:39px;font-size:.92rem;padding-inline:14px}
   h1{font-size:3rem}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:33px 22px}
   .filters button{padding-inline:14px}.featured{gap:4%}.featured .caption{font-size:1rem}
+}
+@media(min-width:746px) and (max-width:830px){
+  [data-theme=dark] .hero{--scene-height:min(305px,39vw)}
+  html:lang(en) .hero h1{font-size:min(3rem,5.5vw)}
 }
 @media(max-width:745px){
   .bar{height:64px}.brand{font-size:1.34rem}
