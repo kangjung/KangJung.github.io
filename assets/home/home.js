@@ -32,12 +32,12 @@ more.onclick=()=>{limit+=6;render(true)}
 function visit(){
   const id=location.hash.slice(1)
   if(!id||id==='top'){filter('all');return}
-  if(id==='kiwi'){location.replace('/emoticons/kiwi/'+(lang?'en/':''));return}
   // Old #slug links still lead to the original detail page.
-  const old=allWorks.find(item=>item.slug===id && (item.type==='app'||item.type==='game'))
+  const old=allWorks.find(item=>item.slug===id && ['app','game','sticker'].includes(item.type))
   if(old){
     const suffix=lang&&!['city-heist','spin-harvest'].includes(old.slug)?'en/':''
-    location.replace('/'+old.type+'s/'+old.slug+'/'+suffix)
+    const group=old.type==='sticker'?'emoticons':old.type+'s'
+    location.replace('/'+group+'/'+old.slug+'/'+suffix)
     return
   }
   if(Object.hasOwn(routes,id)){

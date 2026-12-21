@@ -3,12 +3,16 @@
 import json
 import re
 from pathlib import Path
+from urllib.parse import urlsplit
 
 root = Path(__file__).resolve().parents[1]
 items = json.loads((root / "assets/appList.json").read_text(encoding="utf-8"))
+editor = (root / "_includes/works.html").read_text(encoding="utf-8")
+works = json.loads(editor.split('<script id="works-data" type="application/json">', 1)[1].split("</script>", 1)[0])
+items.extend(work for work in works if work["type"] == "sticker")
 errors = []
 for item in items:
-    group = "games" if item["type"] == "game" else "apps"
+    group = {"game": "games", "app": "apps", "sticker": "emoticons"}[item["type"]]
     for lang in ("ko", "en"):
         path = root / group / item["slug"]
         if lang == "en":
@@ -19,8 +23,13 @@ for item in items:
             continue
         source = path.read_text(encoding="utf-8")
         for attr in re.findall(r'(?:src|href)="(/(?:game|assets)/[^"]+)"', source):
-            if not (root / attr.lstrip("/")).exists():
+            if not (root / urlsplit(attr).path.lstrip("/")).exists():
                 errors.append(f"Broken local reference: {path}: {attr}")
+        if item["type"] == "sticker":
+            if f'href="{item["url"]}"' not in source:
+                errors.append(f"Missing OGQ link: {path}")
+            if 'class="shot"' not in source or f'/assets/home/{item["slug"]}/' not in source:
+                errors.append(f"Missing emoticon previews: {path}")
         for required in ('rel="canonical"', 'hreflang="ko"', 'hreflang="en"', 'application/ld+json'):
             if required not in source:
                 errors.append(f"Missing metadata: {path}: {required}")

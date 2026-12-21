@@ -18,7 +18,7 @@ const paths={
   'kakaowork-backup':'M6 18H5a3 3 0 0 1-3-3V6a3 3 0 0 1 3-3h14a3 3 0 0 1 3 3v9a3 3 0 0 1-3 3h-6l-7 4Zm6-11v7m-3-3 3 3 3-3',
   'disable-csp':'M12 2 3 6v5c0 5 5 10 9 11 5-2 9-6 9-11V6ZM5 19 19 5'
 }
-function artwork({slug,art,bg,title},eager){
+function artwork({slug,art,bg,title,preview},eager){
   const box=span('art '+art)
   box.dataset.item=slug
   box.style.setProperty('--tint',bg)
@@ -32,8 +32,8 @@ function artwork({slug,art,bg,title},eager){
     return img
   }
   const shot=id=>pic('work/'+id+'.webp')
-  if(art==='kiwi'){
-    for(const n of [5,7,2])box.append(pic('kiwi/'+n+'.png'))
+  if(preview){
+    for(const n of preview)box.append(pic(slug+'/'+n+'.png'))
   }else if(art==='phones'){
     for(const n of ['01','02']){
       const phone=span('phone')
@@ -56,9 +56,10 @@ function artwork({slug,art,bg,title},eager){
 }
 function card(item,index,featured=false){
   const link=create('a','card')
-  const localized=lang && (item.type==='app'||item.type==='game') && !['city-heist','spin-harvest'].includes(item.slug)
-  const url=new URL(item.slug==='kiwi'?'/emoticons/kiwi/':item.url,location.href)
-  if(localized || (lang && item.slug==='kiwi'))url.pathname+='en/'
+  const sticker=item.type==='sticker'
+  const localized=sticker || (['app','game'].includes(item.type) && !['city-heist','spin-harvest'].includes(item.slug))
+  const url=new URL(sticker?'/emoticons/'+item.slug+'/':item.url,location.href)
+  if(lang && localized)url.pathname+='en/'
   const internal=url.hostname==='kangjung.github.io'||url.origin===location.origin
   link.href=internal && item.type!=='tool'?url.pathname+url.search+url.hash:url.href
   if(!internal || item.type==='tool')link.target='_blank'
@@ -69,7 +70,7 @@ function card(item,index,featured=false){
   info.append(row,desc)
   if(featured){
     link.classList.add('featured')
-    desc.textContent=t('과일 상자 속에 숨고 싶은 키위새의 하루를 24가지 표정과 몸짓으로 그렸어요.','Twenty-four glimpses of a shy little bird who wants to hide in a box of kiwifruit.')
+    if(item.featuredDesc)desc.textContent=item.featuredDesc[lang]
     info.append(span('solid',t('이모티콘 보기','View emoticons')))
   }
   link.append(artwork(item,index<3),info)

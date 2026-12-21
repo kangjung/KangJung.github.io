@@ -17,6 +17,7 @@ html:lang(en) .copy p{max-width:26em;letter-spacing:-.016em}
 .extra{font-weight:630;padding:10px 0}
 .composition>.art{background:transparent;align-self:stretch;min-height:100%;height:100%;aspect-ratio:auto;overflow:visible;border-radius:0;pointer-events:none}
 .composition>.art::before{content:none}
+.composition .notepad img{width:min(84%,400px)}
 .spotlight[data-slug=kiwi]{position:relative}
 .spotlight[data-slug=kiwi]::before{content:"";position:absolute;inset:0;pointer-events:none;background-image:radial-gradient(circle,#ffffffe3 1.65px,transparent 2px);background-size:35px 35px;mask-image:linear-gradient(to right,transparent 32%,black 72%);opacity:.69}
 .composition .kiwi img{filter:none;top:auto;bottom:auto}
@@ -45,9 +46,9 @@ html:lang(en) .copy p{max-width:26em;letter-spacing:-.016em}
 .shots-pickip .shot{background:var(--soft);padding:26px 15px;display:grid;justify-items:center}
 .shots-pickip .shot img{width:auto;max-width:100%;height:min(400px,60vw);border-radius:14px}
 .note{margin-top:15px;font-weight:630}
-.shots-kiwi{grid-template-columns:repeat(5,1fr);border-radius:18px;padding:0 12px 16px;gap:14px;transition:background-color .22s;align-items:center}
-.shots-kiwi .shot{padding:5px 12px 8px}
-.shots-kiwi .shot:focus-visible{outline-offset:0}
+.shots-sticker{grid-template-columns:repeat(5,1fr);border-radius:18px;padding:0 12px 16px;gap:14px;transition:background-color .22s;align-items:center}
+.shots-sticker .shot{padding:5px 12px 8px}
+.shots-sticker .shot:focus-visible{outline-offset:0}
 .swatches{margin-right:-4px;gap:2px}
 .swatches button{height:38px;width:38px;display:grid;place-content:center}
 .swatches button:before{content:"";width:24px;height:24px;border-radius:50%;background:var(--paint);box-shadow:inset 0 0 0 1px #72869b5c}
@@ -84,7 +85,7 @@ html:lang(en) .copy p{max-width:26em;letter-spacing:-.016em}
  .copy h1{font-size:clamp(2.1rem,4.4vw,2.5rem)}
  .places{gap:8px 15px;margin-top:22px}
  .places .solid{padding:0 18px}
- .shots-kiwi .shot{padding-inline:2px}
+ .shots-sticker .shot{padding-inline:2px}
  .shots-secret-shelf{grid-template-columns:repeat(3,1fr)}
 }
 @media(max-width:940px) and (min-width:746px){
@@ -102,6 +103,7 @@ html:lang(en) .copy p{max-width:26em;letter-spacing:-.016em}
  .places .solid{height:43px;padding-inline:18px;font-size:.96rem}
  .extra{font-size:.925rem}
  .composition>.art{width:min(100%,420px);margin:17px auto 0;height:min(55vw,245px);min-height:auto}
+ .composition .notepad img{width:min(70%,280px)}
  .composition>.kiwi{margin:0 auto 4px;height:min(57vw,260px)}
  .composition>.cover{margin-top:0;height:min(62vw,290px)}
  .composition>.phones{height:min(57vw,282px)}
@@ -113,9 +115,9 @@ html:lang(en) .copy p{max-width:26em;letter-spacing:-.016em}
  .block-heading h2{font-size:1.48rem}
  .tiles{grid-template-columns:1fr 1fr;gap:12px}
  .shots-secret-shelf{grid-template-columns:repeat(3,1fr);gap:9px}
- .shots-kiwi{grid-template-columns:repeat(6,1fr);gap:2px;padding:0 0 14px}
- .shots-kiwi .shot{grid-column:span 2;padding:0 5px 4px}
- .shots-kiwi .shot:nth-child(4){grid-column:2 / span 2}
+ .shots-sticker{grid-template-columns:repeat(6,1fr);gap:2px;padding:0 0 14px}
+ .shots-sticker .shot{grid-column:span 2;padding:0 5px 4px}
+ .shots-sticker .shot:nth-child(4){grid-column:2 / span 2}
  .swatches{gap:0}
  .swatches button{width:34px;height:34px}
  .swatches button:before{height:21px;width:21px}
@@ -161,7 +163,7 @@ html:lang(en) .copy p{max-width:26em;letter-spacing:-.016em}
 [data-work=animal-escape] #view-caption{max-width:36ch;font-size:.93rem;line-height:1.4}
 .shot{display:block}
 .shot img{aspect-ratio:9/16;object-fit:contain}
-.shots-kiwi .shot img{aspect-ratio:240/208}
+.shots-sticker .shot img{aspect-ratio:240/208}
 .shots-pickip .shot img{aspect-ratio:auto}
 .shots-why-am-i-paying .shot img{aspect-ratio:1284/2778}
 .shots-city-heist .shot img{aspect-ratio:16/9}
@@ -194,13 +196,13 @@ html:lang(en) .copy p{max-width:26em;letter-spacing:-.016em}
 .view-tools strong{margin-inline:auto}
 html:lang(ja) body{word-break:normal}
 @media(min-width:1021px){
-  .tiles:not(.shots-kiwi,.shots-city-heist){grid-template-columns:repeat(var(--cols),minmax(0,1fr))}
+  .tiles:not(.shots-sticker,.shots-city-heist){grid-template-columns:repeat(var(--cols),minmax(0,1fr))}
   .tiles:is([data-count="8"],[data-count="10"]){gap:20px}
   .copy h1{font-size:clamp(2.5rem,4.05vw,3.62rem)}
 }
 @media(min-width:746px) and (max-width:1020px){
   .composition .art.cover:not([data-item=animal-escape]) img{max-height:265px}
-  .tiles[data-count="5"]:not(.shots-kiwi),.tiles[data-count="10"]{grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+  .tiles[data-count="5"]:not(.shots-sticker),.tiles[data-count="10"]{grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
   .tiles[data-count="6"]{grid-template-columns:repeat(3,minmax(0,1fr))}
   .tiles[data-count="1"]{grid-template-columns:1fr}
   .film{grid-template-columns:auto minmax(0,76%)}

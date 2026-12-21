@@ -82,6 +82,11 @@ h2{font-size:clamp(1.8rem,2.22vw,2.32rem);line-height:1.2;font-weight:775;letter
 .badge img,.app-mark,.browser{width:33%;aspect-ratio:1;border-radius:23%;box-shadow:0 10px 25px #1628391c,0 3px 7px #16283912}
 .badge img{object-fit:cover}
 .badge:before,.phones:before,.pickip:before{content:'';position:absolute;inset:0;background:linear-gradient(138deg,#fff6,transparent 75%);z-index:-1}
+.card .notepad,.spotlight[data-slug=office-notes]{
+  background-image:linear-gradient(#fff5 1px,transparent 1px),linear-gradient(90deg,#fff5 1px,transparent 1px);
+  background-size:24px 24px;
+}
+.notepad img{position:absolute;bottom:0;width:66%}
 .kiwi{background-image:radial-gradient(circle,#fff9 1.45px,transparent 1.7px);background-size:7cqw 7cqw}
 .kiwi img{position:absolute;filter:drop-shadow(0 4px 1px #9a5f2e20);max-width:none}
 .kiwi img:first-child{width:41%;left:-2%;top:13%;rotate:-12deg}

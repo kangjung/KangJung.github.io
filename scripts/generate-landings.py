@@ -1,7 +1,7 @@
 """Build static, bilingual landing pages from assets/appList.json.
 
 Run from the repository root: python scripts/generate-landings.py
-Manual product pages stay independent. Also renders the kiwi emoticon from the homepage editor.
+Manual product pages stay independent. Also renders emoticon sets from the homepage editor.
 """
 
 from __future__ import annotations
@@ -84,8 +84,19 @@ BOOKS = [
     ("책장", "Bookshelf"), ("독서 기록", "Reading log"), ("마음에 남은 문장", "Favorite passages"),
     ("독서 통계", "Reading statistics"), ("월간 독서 엽서", "Monthly reading postcard"), ("책등으로 보기", "Book spines")
 ]
-BIRDS = [(3, "일이 산더미", "Buried in work"), (5, "눈물이 뚝뚝", "In tears"), (7, "좋아해요", "A little crush"),
-         (14, "힘내요", "Cheering you on"), (2, "양손 가득 쇼핑", "Shopping spree")]
+STICKER_SHOTS = {
+    "kiwi": [
+        (3, "일이 산더미", "Buried in work"), (5, "눈물이 뚝뚝", "In tears"), (7, "좋아해요", "A little crush"),
+        (14, "힘내요", "Cheering you on"), (2, "양손 가득 쇼핑", "Shopping spree"),
+    ],
+    "office-notes": [
+        (1, "왜 커피 마셔도 졸리냐", "Why am I still sleepy after coffee?"),
+        (6, "점심 뭐 먹지?", "What’s for lunch?"),
+        (15, "이게 내 일이 맞나?", "Is this even my job?"),
+        (17, "나만 이상한건가?", "Is it just me?"),
+        (4, "집에 가고파", "I want to go home"),
+    ],
+}
 JA = {"Creations": "作品一覧", "Emoticons": "絵文字", "Blog": "ブログ", "Naver Blog": "Naver ブログ",
       "Dev notes": "開発ノート", "About": "自己紹介", "OGQ Market": "OGQ マーケット"}
 
@@ -129,8 +140,8 @@ def artwork(slug, work, image):
     folder = "/assets/home/work/"
     def pic(src):
         return f'<img alt="" src="{esc(src)}" fetchpriority="high">'
-    if slug == "kiwi":
-        images = "".join(pic(f"/assets/home/kiwi/{n}.png") for n in (5, 7, 2))
+    if work.get("preview"):
+        images = "".join(pic(f"/assets/home/{slug}/{n}.png") for n in work["preview"])
     elif art == "phones":
         images = "".join('<span class="phone">' + pic(folder + slug + suffix) + '</span>' for suffix in ("-01.webp", "-02.webp"))
     elif slug == "pickip":
@@ -169,10 +180,11 @@ def gallery(slug, kind, lang, title, shots):
         images.append(f'<a href="{esc(path)}" class="shot" aria-label="{esc(label)} · {loc(lang,"크게 보기","Enlarge","拡大表示")}">'
                       f'<img src="{esc(path)}" alt="{esc(label)}" loading="lazy" decoding="async">{note}</a>')
     count = len(images)
+    layout = "sticker" if kind == "sticker" else slug
     cols = count if count <= 6 else (count+1)//2
     return f'''<section class="wrap gallery" id="screenshots">
     <div class="block-heading"><h2>{caption}</h2>{swatches}</div>
-    <div class="tiles shots-{slug}" style="--cols:{cols}" data-count="{count}">{"".join(images)}</div>
+    <div class="tiles shots-{layout}" style="--cols:{cols}" data-count="{count}">{"".join(images)}</div>
   </section>'''
 
 
@@ -205,20 +217,21 @@ def document(slug, kind, lang, title, head, languages, stores, shots, extras="",
     intro = esc(loc(lang,*INTROS.get(slug, work.get("desc", ("",""))))).replace("\n", "<br>")
     gallery_html = gallery(slug, kind, lang, title, shots)
     media = artwork(slug, work, image)
+    version = "?v=office1" if kind == "sticker" else ""
     click = loc(lang,"본문으로 이동","Skip to content","本文へ移動")
     return f'''<!doctype html>
 <html lang="{lang}">
 <head>
 {head.strip()}
   <link rel="preload" href="/assets/home/font.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/home/home.css">
-  <link rel="stylesheet" href="/assets/home/work.css">
+  <link rel="stylesheet" href="/assets/home/home.css{version}">
+  <link rel="stylesheet" href="/assets/home/work.css{version}">
   <script>
     try {{
       document.documentElement.dataset.theme = localStorage.getItem('color-scheme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light')
     }} catch {{}}
   </script>
-  <script src="/assets/home/showcase.js" defer></script>
+  <script src="/assets/home/showcase.js{version}" defer></script>
   <script src="/assets/home/work.js" defer></script>
 </head>
 <body data-work="{slug}">
@@ -257,15 +270,16 @@ def document(slug, kind, lang, title, head, languages, stores, shots, extras="",
 '''
 
 
-def bird(lang):
-    work = WORKS["kiwi"]
+def sticker(work, lang):
+    slug = work["slug"]
     title = loc(lang, *work["title"])
-    root = "/emoticons/kiwi/"
+    root = f"/emoticons/{slug}/"
     paths = {"ko": root, "en": root + "en/"}
     url = BASE + paths[lang]
     desc = loc(lang, *work["desc"])
+    cover = work["preview"][len(work["preview"]) // 2]
     schema = {"@context":"https://schema.org", "@type":"CreativeWork", "name": title, "url":url,
-              "image": BASE + "/assets/home/kiwi/7.png", "author":{"@type":"Person","name":"KangJung"}, "sameAs":work["url"]}
+              "image": BASE + f"/assets/home/{slug}/{cover}.png", "author":{"@type":"Person","name":"KangJung"}, "sameAs":work["url"]}
     head = f'''  <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{esc(title)} | KangJung</title>
@@ -280,8 +294,8 @@ def bird(lang):
   <meta property="og:url" content="{url}">
   <meta property="og:image" content="{schema["image"]}">
   <script type="application/ld+json">{json.dumps(schema, ensure_ascii=False)}</script>'''
-    shots = [(f"/assets/home/kiwi/{n}.png", loc(lang, ko, en)) for n, ko, en in BIRDS]
-    return document("kiwi", "sticker", lang, title, head, paths, [(loc(lang, "네이버 OGQ마켓에서 보기","View on OGQ Market"), work["url"])], shots)
+    shots = [(f"/assets/home/{slug}/{n}.png", loc(lang, ko, en)) for n, ko, en in STICKER_SHOTS[slug]]
+    return document(slug, "sticker", lang, title, head, paths, [(loc(lang, "네이버 OGQ마켓에서 보기","View on OGQ Market"), work["url"])], shots)
 
 
 
@@ -371,11 +385,16 @@ def main() -> None:
                 folder = folder / "en"
             folder.mkdir(parents=True, exist_ok=True)
             (folder / "index.html").write_text(render(item, lang), encoding="utf-8", newline="\n")
-    for lang in ("ko","en"):
-        folder = ROOT / "emoticons/kiwi" / ("en" if lang == "en" else "")
-        folder.mkdir(parents=True, exist_ok=True)
-        (folder / "index.html").write_text(bird(lang), encoding="utf-8", newline="\n")
-    print(f"Generated {len(ITEMS)*2+2} pages. Manual works unchanged.")
+    stickers = [work for work in WORKS.values() if work["type"] == "sticker"]
+    for work in stickers:
+        slug = work["slug"]
+        if slug not in STICKER_SHOTS:
+            raise ValueError(f"Missing emoticon previews for {slug}")
+        for lang in ("ko", "en"):
+            folder = ROOT / "emoticons" / slug / ("en" if lang == "en" else "")
+            folder.mkdir(parents=True, exist_ok=True)
+            (folder / "index.html").write_text(sticker(work, lang), encoding="utf-8", newline="\n")
+    print(f"Generated {2*(len(ITEMS)+len(stickers))} pages. Manual works unchanged.")
 
 
 if __name__ == "__main__":
