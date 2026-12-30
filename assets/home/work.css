@@ -17,9 +17,9 @@ html:lang(en) .copy p{max-width:26em;letter-spacing:-.016em}
 .extra{font-weight:630;padding:10px 0}
 .composition>.art{background:transparent;align-self:stretch;min-height:100%;height:100%;aspect-ratio:auto;overflow:visible;border-radius:0;pointer-events:none}
 .composition>.art::before{content:none}
-.composition .notepad img{width:min(84%,400px)}
-.spotlight[data-slug=kiwi]{position:relative}
-.spotlight[data-slug=kiwi]::before{content:"";position:absolute;inset:0;pointer-events:none;background-image:radial-gradient(circle,#ffffffe3 1.65px,transparent 2px);background-size:35px 35px;mask-image:linear-gradient(to right,transparent 32%,black 72%);opacity:.69}
+.composition :is(.notepad,.wawang) img{width:min(84%,400px)}
+.spotlight:is([data-slug=kiwi],[data-slug=wawang]){position:relative}
+.spotlight:is([data-slug=kiwi],[data-slug=wawang])::before{content:"";position:absolute;inset:0;pointer-events:none;background-image:radial-gradient(circle,#ffffffe3 1.65px,transparent 2px);background-size:35px 35px;mask-image:linear-gradient(to right,transparent 32%,black 72%);opacity:.69}
 .composition .kiwi img{filter:none;top:auto;bottom:auto}
 .composition .kiwi img:first-child{width:40%;left:-1%;translate:0 -13%;rotate:-11deg}
 .composition .kiwi img:nth-child(2){width:50%;left:24%;translate:0 12%;rotate:3deg}
@@ -103,13 +103,13 @@ html:lang(en) .copy p{max-width:26em;letter-spacing:-.016em}
  .places .solid{height:43px;padding-inline:18px;font-size:.96rem}
  .extra{font-size:.925rem}
  .composition>.art{width:min(100%,420px);margin:17px auto 0;height:min(55vw,245px);min-height:auto}
- .composition .notepad img{width:min(70%,280px)}
+ .composition :is(.notepad,.wawang) img{width:min(70%,280px)}
  .composition>.kiwi{margin:0 auto 4px;height:min(57vw,260px)}
  .composition>.cover{margin-top:0;height:min(62vw,290px)}
  .composition>.phones{height:min(57vw,282px)}
  .composition .phone{width:44%}
  .composition .cover img{width:125%;left:50%}
- .spotlight[data-slug=kiwi]::before{mask-image:linear-gradient(transparent 28%,black 80%);background-size:25px 25px}
+ .spotlight:is([data-slug=kiwi],[data-slug=wawang])::before{mask-image:linear-gradient(transparent 28%,black 80%);background-size:25px 25px}
  .gallery{padding-block:30px 32px}
  .block-heading{margin-bottom:18px;gap:8px}
  .block-heading h2{font-size:1.48rem}

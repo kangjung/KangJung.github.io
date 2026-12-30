@@ -85,6 +85,10 @@ BOOKS = [
     ("독서 통계", "Reading statistics"), ("월간 독서 엽서", "Monthly reading postcard"), ("책등으로 보기", "Book spines")
 ]
 STICKER_SHOTS = {
+    "wawang": [
+        (6, "혀를 날름", "Tongue flick"), (11, "졸린 눈으로 커피 한 잔", "A sleepy sip of coffee"),
+        (8, "로딩 중", "Still loading"), (10, "엄지 척", "Thumbs up"), (21, "축하해!", "Congratulations!"),
+    ],
     "kiwi": [
         (3, "일이 산더미", "Buried in work"), (5, "눈물이 뚝뚝", "In tears"), (7, "좋아해요", "A little crush"),
         (14, "힘내요", "Cheering you on"), (2, "양손 가득 쇼핑", "Shopping spree"),
@@ -217,7 +221,7 @@ def document(slug, kind, lang, title, head, languages, stores, shots, extras="",
     intro = esc(loc(lang,*INTROS.get(slug, work.get("desc", ("",""))))).replace("\n", "<br>")
     gallery_html = gallery(slug, kind, lang, title, shots)
     media = artwork(slug, work, image)
-    version = "?v=office1" if kind == "sticker" else ""
+    version = "?v=stickers2" if kind == "sticker" else ""
     click = loc(lang,"본문으로 이동","Skip to content","本文へ移動")
     return f'''<!doctype html>
 <html lang="{lang}">
